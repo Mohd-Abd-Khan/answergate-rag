@@ -1,0 +1,407 @@
+{
+  "counts_by_intent_and_split": {
+    "cancel_order": {
+      "corpus": {
+        "groups": 371,
+        "rows": 878
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 49
+      },
+      "test": {
+        "groups": 30,
+        "rows": 71
+      }
+    },
+    "change_order": {
+      "corpus": {
+        "groups": 797,
+        "rows": 933
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 24
+      },
+      "test": {
+        "groups": 30,
+        "rows": 40
+      }
+    },
+    "change_shipping_address": {
+      "corpus": {
+        "groups": 909,
+        "rows": 923
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "check_cancellation_fee": {
+      "corpus": {
+        "groups": 879,
+        "rows": 898
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 32
+      }
+    },
+    "check_invoice": {
+      "corpus": {
+        "groups": 858,
+        "rows": 949
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 31
+      }
+    },
+    "check_payment_methods": {
+      "corpus": {
+        "groups": 938,
+        "rows": 947
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 32
+      }
+    },
+    "check_refund_policy": {
+      "corpus": {
+        "groups": 920,
+        "rows": 946
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 31
+      }
+    },
+    "complaint": {
+      "corpus": {
+        "groups": 947,
+        "rows": 950
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "contact_customer_service": {
+      "corpus": {
+        "groups": 925,
+        "rows": 950
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "contact_human_agent": {
+      "corpus": {
+        "groups": 919,
+        "rows": 948
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 21
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "create_account": {
+      "corpus": {
+        "groups": 817,
+        "rows": 944
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 33
+      }
+    },
+    "delete_account": {
+      "corpus": {
+        "groups": 848,
+        "rows": 942
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 21
+      },
+      "test": {
+        "groups": 30,
+        "rows": 32
+      }
+    },
+    "delivery_options": {
+      "corpus": {
+        "groups": 591,
+        "rows": 925
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 27
+      },
+      "test": {
+        "groups": 30,
+        "rows": 43
+      }
+    },
+    "delivery_period": {
+      "corpus": {
+        "groups": 937,
+        "rows": 948
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 21
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "edit_account": {
+      "corpus": {
+        "groups": 716,
+        "rows": 942
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 25
+      },
+      "test": {
+        "groups": 30,
+        "rows": 33
+      }
+    },
+    "get_invoice": {
+      "corpus": {
+        "groups": 827,
+        "rows": 931
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 26
+      },
+      "test": {
+        "groups": 30,
+        "rows": 42
+      }
+    },
+    "get_refund": {
+      "corpus": {
+        "groups": 856,
+        "rows": 947
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "newsletter_subscription": {
+      "corpus": {
+        "groups": 932,
+        "rows": 948
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 21
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "payment_issue": {
+      "corpus": {
+        "groups": 942,
+        "rows": 949
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "place_order": {
+      "corpus": {
+        "groups": 939,
+        "rows": 947
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 31
+      }
+    },
+    "recover_password": {
+      "corpus": {
+        "groups": 937,
+        "rows": 945
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "registration_problems": {
+      "corpus": {
+        "groups": 939,
+        "rows": 949
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "review": {
+      "corpus": {
+        "groups": 942,
+        "rows": 947
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 20
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "set_up_shipping_address": {
+      "corpus": {
+        "groups": 939,
+        "rows": 946
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 21
+      },
+      "test": {
+        "groups": 30,
+        "rows": 30
+      }
+    },
+    "switch_account": {
+      "corpus": {
+        "groups": 755,
+        "rows": 937
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 25
+      },
+      "test": {
+        "groups": 30,
+        "rows": 38
+      }
+    },
+    "track_order": {
+      "corpus": {
+        "groups": 709,
+        "rows": 929
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 26
+      },
+      "test": {
+        "groups": 30,
+        "rows": 40
+      }
+    },
+    "track_refund": {
+      "corpus": {
+        "groups": 634,
+        "rows": 916
+      },
+      "dev": {
+        "groups": 20,
+        "rows": 33
+      },
+      "test": {
+        "groups": 30,
+        "rows": 49
+      }
+    }
+  },
+  "counts_by_split": {
+    "corpus": 25314,
+    "dev": 620,
+    "test": 938
+  },
+  "created_at_utc": "2026-08-02T11:35:37.229222+00:00",
+  "cross_intent_examples": {},
+  "cross_intent_normalized_questions": 0,
+  "dev_groups_per_intent": 20,
+  "generator_file_sha256": "a492a37e0b6bbdfe0bb83fdca3b8b2102eaa1a0969498fda4cc478c7d912477d",
+  "git_commit_before_execution": "9a3554c6c3866b8f942994cf5655d8349f0afda7",
+  "group_counts_by_split": {
+    "corpus": 22723,
+    "dev": 540,
+    "test": 810
+  },
+  "raw_row_count": 26872,
+  "schema_version": "1.0",
+  "seed": 13,
+  "source_csv_path": "data/Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv",
+  "source_csv_sha256": "6f81102b0100b97b8468eb04368033a23206bf1fde9d53500d5806ec1001a434",
+  "split_unit": "(intent, normalise(instruction))",
+  "test_groups_per_intent": 30,
+  "unique_intent_count": 27,
+  "unique_normalized_group_count": 24073
+}

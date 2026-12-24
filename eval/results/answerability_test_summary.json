@@ -1,0 +1,784 @@
+{
+  "bootstrap": {
+    "method": "percentile",
+    "n_boot": 2000,
+    "seed": 13
+  },
+  "chunks_indexed": 432,
+  "confidence_intervals_95": {
+    "accuracy": [
+      0.8553,
+      0.899
+    ],
+    "recall": [
+      0.8605,
+      0.9049
+    ],
+    "specificity": [
+      0.7846,
+      0.9
+    ]
+  },
+  "confusion_matrix": {
+    "false_negative": 95,
+    "false_positive": 20,
+    "true_negative": 110,
+    "true_positive": 715
+  },
+  "context": {
+    "context_tokens": 900,
+    "max_per_doc": 2,
+    "max_sources": 4,
+    "min_score_ratio": 0.55
+  },
+  "corpus_version": "815b00f52729de7b",
+  "created_at_utc": "2026-12-24T04:30:30.133243+00:00",
+  "decision_rule": "build_context(index, question)['top_score'] >= ABSTAIN_FLOOR",
+  "dev_calibration_sha256": "93afaa956ea611e24eb2b9680d1d30d3275f583e26f38943f4520c72fe1e7b06",
+  "elapsed_seconds": 385.1,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "error_count": 115,
+  "external_llm_called": false,
+  "git_commit": "8384e2dbf17b714f3706010abe84b0c8ebca7036",
+  "limited_to": null,
+  "metrics": {
+    "accuracy": 0.8777,
+    "balanced_accuracy": 0.8644,
+    "confusion_matrix": {
+      "false_negative": 95,
+      "false_positive": 20,
+      "true_negative": 110,
+      "true_positive": 715
+    },
+    "f1": 0.9256,
+    "false_answer_rate": 0.1538,
+    "false_refusal_rate": 0.1173,
+    "n_negative": 130,
+    "n_positive": 810,
+    "n_total": 940,
+    "precision": 0.9728,
+    "recall": 0.8827,
+    "specificity": 0.8462
+  },
+  "negative_annotation_status": "auto_curated_unreviewed",
+  "negative_count": 130,
+  "negative_ground_truth_file": "eval/out_of_scope_ground_truth_test.jsonl",
+  "negative_ground_truth_sha256": "4020733568f570743bb6601e92a6c9f05b521b3428e5ff757feb52040a60c83d",
+  "negative_score_stats": {
+    "max": 0.9972,
+    "mean": 0.2038,
+    "median": 0.0022,
+    "min": 0.0,
+    "n": 130,
+    "p10": 0.0,
+    "p90": 0.9104
+  },
+  "positive_count": 810,
+  "positive_ground_truth_file": "eval/retrieval_ground_truth_test.jsonl",
+  "positive_ground_truth_sha256": "95fcf249e237139dd3dcddaa18353fb0bb621fa174dc4338a1d32a4f52165d5f",
+  "positive_score_stats": {
+    "max": 0.9999,
+    "mean": 0.9047,
+    "median": 0.9963,
+    "min": 0.0,
+    "n": 810,
+    "p10": 0.6989,
+    "p90": 0.9997
+  },
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "results_by_flag_letter": {
+    "B": {
+      "accuracy": 0.8827,
+      "answer_rate": 0.8827,
+      "answered": 715,
+      "n": 810,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9047,
+        "median": 0.9963,
+        "min": 0.0,
+        "n": 810,
+        "p10": 0.6989,
+        "p90": 0.9997
+      }
+    },
+    "C": {
+      "accuracy": 0.8901,
+      "answer_rate": 0.8901,
+      "answered": 81,
+      "n": 91,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9081,
+        "median": 0.9935,
+        "min": 0.0011,
+        "n": 91,
+        "p10": 0.741,
+        "p90": 0.9996
+      }
+    },
+    "E": {
+      "accuracy": 0.9322,
+      "answer_rate": 0.9322,
+      "answered": 55,
+      "n": 59,
+      "score": {
+        "max": 0.9996,
+        "mean": 0.9342,
+        "median": 0.9901,
+        "min": 0.1545,
+        "n": 59,
+        "p10": 0.8791,
+        "p90": 0.9992
+      }
+    },
+    "I": {
+      "accuracy": 0.8491,
+      "answer_rate": 0.8491,
+      "answered": 197,
+      "n": 232,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.8722,
+        "median": 0.9953,
+        "min": 0.0,
+        "n": 232,
+        "p10": 0.399,
+        "p90": 0.9997
+      }
+    },
+    "K": {
+      "accuracy": 0.8125,
+      "answer_rate": 0.8125,
+      "answered": 39,
+      "n": 48,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.8417,
+        "median": 0.9941,
+        "min": 0.0086,
+        "n": 48,
+        "p10": 0.3248,
+        "p90": 0.9996
+      }
+    },
+    "L": {
+      "accuracy": 0.8792,
+      "answer_rate": 0.8792,
+      "answered": 648,
+      "n": 737,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9035,
+        "median": 0.9962,
+        "min": 0.0,
+        "n": 737,
+        "p10": 0.6852,
+        "p90": 0.9996
+      }
+    },
+    "M": {
+      "accuracy": 0.8868,
+      "answer_rate": 0.8868,
+      "answered": 141,
+      "n": 159,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9089,
+        "median": 0.9959,
+        "min": 0.0001,
+        "n": 159,
+        "p10": 0.711,
+        "p90": 0.9996
+      }
+    },
+    "N": {
+      "accuracy": 1.0,
+      "answer_rate": 1.0,
+      "answered": 16,
+      "n": 16,
+      "score": {
+        "max": 0.9996,
+        "mean": 0.9792,
+        "median": 0.9949,
+        "min": 0.8914,
+        "n": 16,
+        "p10": 0.9364,
+        "p90": 0.9994
+      }
+    },
+    "P": {
+      "accuracy": 0.8222,
+      "answer_rate": 0.8222,
+      "answered": 37,
+      "n": 45,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.8599,
+        "median": 0.9935,
+        "min": 0.0011,
+        "n": 45,
+        "p10": 0.3584,
+        "p90": 0.9995
+      }
+    },
+    "Q": {
+      "accuracy": 0.7656,
+      "answer_rate": 0.7656,
+      "answered": 196,
+      "n": 256,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.8218,
+        "median": 0.9899,
+        "min": 0.0,
+        "n": 256,
+        "p10": 0.1467,
+        "p90": 0.9996
+      }
+    },
+    "S": {
+      "accuracy": 0.6667,
+      "answer_rate": 0.6667,
+      "answered": 2,
+      "n": 3,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.6654,
+        "median": 0.9963,
+        "min": 0.0,
+        "n": 3,
+        "p10": 0.1993,
+        "p90": 0.9992
+      }
+    },
+    "V": {
+      "accuracy": 1.0,
+      "answer_rate": 1.0,
+      "answered": 5,
+      "n": 5,
+      "score": {
+        "max": 0.9945,
+        "mean": 0.9489,
+        "median": 0.9381,
+        "min": 0.9113,
+        "n": 5,
+        "p10": 0.9126,
+        "p90": 0.9911
+      }
+    },
+    "W": {
+      "accuracy": 0.6538,
+      "answer_rate": 0.6538,
+      "answered": 34,
+      "n": 52,
+      "score": {
+        "max": 0.9972,
+        "mean": 0.7534,
+        "median": 0.931,
+        "min": 0.0001,
+        "n": 52,
+        "p10": 0.1567,
+        "p90": 0.9948
+      }
+    },
+    "Z": {
+      "accuracy": 0.6272,
+      "answer_rate": 0.6272,
+      "answered": 106,
+      "n": 169,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.7009,
+        "median": 0.9257,
+        "min": 0.0,
+        "n": 169,
+        "p10": 0.022,
+        "p90": 0.9986
+      }
+    }
+  },
+  "results_by_intent": {
+    "cancel_order": {
+      "accuracy": 0.9,
+      "answer_rate": 0.9,
+      "answered": 27,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9312,
+        "median": 0.9991,
+        "min": 0.318,
+        "n": 30,
+        "p10": 0.8223,
+        "p90": 0.9998
+      }
+    },
+    "change_order": {
+      "accuracy": 1.0,
+      "answer_rate": 1.0,
+      "answered": 30,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9959,
+        "median": 0.9995,
+        "min": 0.9449,
+        "n": 30,
+        "p10": 0.9944,
+        "p90": 0.9998
+      }
+    },
+    "change_shipping_address": {
+      "accuracy": 0.9,
+      "answer_rate": 0.9,
+      "answered": 27,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9422,
+        "median": 0.9914,
+        "min": 0.2573,
+        "n": 30,
+        "p10": 0.8962,
+        "p90": 0.9996
+      }
+    },
+    "check_cancellation_fee": {
+      "accuracy": 0.9,
+      "answer_rate": 0.9,
+      "answered": 27,
+      "n": 30,
+      "score": {
+        "max": 0.9998,
+        "mean": 0.9103,
+        "median": 0.9992,
+        "min": 0.0122,
+        "n": 30,
+        "p10": 0.905,
+        "p90": 0.9998
+      }
+    },
+    "check_invoice": {
+      "accuracy": 0.8667,
+      "answer_rate": 0.8667,
+      "answered": 26,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.8606,
+        "median": 0.9866,
+        "min": 0.0986,
+        "n": 30,
+        "p10": 0.6569,
+        "p90": 0.9996
+      }
+    },
+    "check_payment_methods": {
+      "accuracy": 0.9333,
+      "answer_rate": 0.9333,
+      "answered": 28,
+      "n": 30,
+      "score": {
+        "max": 0.9994,
+        "mean": 0.9589,
+        "median": 0.9963,
+        "min": 0.3259,
+        "n": 30,
+        "p10": 0.9512,
+        "p90": 0.9993
+      }
+    },
+    "check_refund_policy": {
+      "accuracy": 0.9,
+      "answer_rate": 0.9,
+      "answered": 27,
+      "n": 30,
+      "score": {
+        "max": 0.9997,
+        "mean": 0.9218,
+        "median": 0.9979,
+        "min": 0.0001,
+        "n": 30,
+        "p10": 0.9539,
+        "p90": 0.9996
+      }
+    },
+    "complaint": {
+      "accuracy": 0.8,
+      "answer_rate": 0.8,
+      "answered": 24,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.8485,
+        "median": 0.9932,
+        "min": 0.0096,
+        "n": 30,
+        "p10": 0.2829,
+        "p90": 0.9994
+      }
+    },
+    "contact_customer_service": {
+      "accuracy": 0.8,
+      "answer_rate": 0.8,
+      "answered": 24,
+      "n": 30,
+      "score": {
+        "max": 0.9993,
+        "mean": 0.8539,
+        "median": 0.9963,
+        "min": 0.0001,
+        "n": 30,
+        "p10": 0.3938,
+        "p90": 0.9992
+      }
+    },
+    "contact_human_agent": {
+      "accuracy": 0.8333,
+      "answer_rate": 0.8333,
+      "answered": 25,
+      "n": 30,
+      "score": {
+        "max": 0.9998,
+        "mean": 0.8577,
+        "median": 0.9946,
+        "min": 0.0,
+        "n": 30,
+        "p10": 0.52,
+        "p90": 0.9994
+      }
+    },
+    "create_account": {
+      "accuracy": 0.9333,
+      "answer_rate": 0.9333,
+      "answered": 28,
+      "n": 30,
+      "score": {
+        "max": 0.9997,
+        "mean": 0.9342,
+        "median": 0.9971,
+        "min": 0.0623,
+        "n": 30,
+        "p10": 0.8327,
+        "p90": 0.9994
+      }
+    },
+    "delete_account": {
+      "accuracy": 0.9,
+      "answer_rate": 0.9,
+      "answered": 27,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9327,
+        "median": 0.9966,
+        "min": 0.1545,
+        "n": 30,
+        "p10": 0.8515,
+        "p90": 0.9996
+      }
+    },
+    "delivery_options": {
+      "accuracy": 0.9333,
+      "answer_rate": 0.9333,
+      "answered": 28,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9427,
+        "median": 0.9947,
+        "min": 0.0,
+        "n": 30,
+        "p10": 0.9571,
+        "p90": 0.9994
+      }
+    },
+    "delivery_period": {
+      "accuracy": 0.9333,
+      "answer_rate": 0.9333,
+      "answered": 28,
+      "n": 30,
+      "score": {
+        "max": 0.999,
+        "mean": 0.9286,
+        "median": 0.9919,
+        "min": 0.2986,
+        "n": 30,
+        "p10": 0.848,
+        "p90": 0.9987
+      }
+    },
+    "edit_account": {
+      "accuracy": 0.8667,
+      "answer_rate": 0.8667,
+      "answered": 26,
+      "n": 30,
+      "score": {
+        "max": 0.9997,
+        "mean": 0.8822,
+        "median": 0.9894,
+        "min": 0.0011,
+        "n": 30,
+        "p10": 0.7034,
+        "p90": 0.9992
+      }
+    },
+    "get_invoice": {
+      "accuracy": 0.9333,
+      "answer_rate": 0.9333,
+      "answered": 28,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9328,
+        "median": 0.9941,
+        "min": 0.0045,
+        "n": 30,
+        "p10": 0.8804,
+        "p90": 0.9997
+      }
+    },
+    "get_refund": {
+      "accuracy": 0.9,
+      "answer_rate": 0.9,
+      "answered": 27,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9184,
+        "median": 0.9958,
+        "min": 0.0112,
+        "n": 30,
+        "p10": 0.8922,
+        "p90": 0.9996
+      }
+    },
+    "newsletter_subscription": {
+      "accuracy": 0.8667,
+      "answer_rate": 0.8667,
+      "answered": 26,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9308,
+        "median": 0.9964,
+        "min": 0.4887,
+        "n": 30,
+        "p10": 0.7342,
+        "p90": 0.9997
+      }
+    },
+    "payment_issue": {
+      "accuracy": 0.9667,
+      "answer_rate": 0.9667,
+      "answered": 29,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9814,
+        "median": 0.9983,
+        "min": 0.6709,
+        "n": 30,
+        "p10": 0.9836,
+        "p90": 0.9998
+      }
+    },
+    "place_order": {
+      "accuracy": 0.5667,
+      "answer_rate": 0.5667,
+      "answered": 17,
+      "n": 30,
+      "score": {
+        "max": 0.9994,
+        "mean": 0.6486,
+        "median": 0.904,
+        "min": 0.0001,
+        "n": 30,
+        "p10": 0.0139,
+        "p90": 0.9969
+      }
+    },
+    "recover_password": {
+      "accuracy": 0.8333,
+      "answer_rate": 0.8333,
+      "answered": 25,
+      "n": 30,
+      "score": {
+        "max": 0.9994,
+        "mean": 0.8476,
+        "median": 0.9949,
+        "min": 0.0021,
+        "n": 30,
+        "p10": 0.4303,
+        "p90": 0.9989
+      }
+    },
+    "registration_problems": {
+      "accuracy": 0.9,
+      "answer_rate": 0.9,
+      "answered": 27,
+      "n": 30,
+      "score": {
+        "max": 0.9998,
+        "mean": 0.9072,
+        "median": 0.9956,
+        "min": 0.0086,
+        "n": 30,
+        "p10": 0.8362,
+        "p90": 0.9996
+      }
+    },
+    "review": {
+      "accuracy": 0.8333,
+      "answer_rate": 0.8333,
+      "answered": 25,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.8267,
+        "median": 0.9967,
+        "min": 0.0,
+        "n": 30,
+        "p10": 0.0589,
+        "p90": 0.9996
+      }
+    },
+    "set_up_shipping_address": {
+      "accuracy": 0.9,
+      "answer_rate": 0.9,
+      "answered": 27,
+      "n": 30,
+      "score": {
+        "max": 0.9998,
+        "mean": 0.9274,
+        "median": 0.998,
+        "min": 0.0169,
+        "n": 30,
+        "p10": 0.9363,
+        "p90": 0.9996
+      }
+    },
+    "switch_account": {
+      "accuracy": 0.8333,
+      "answer_rate": 0.8333,
+      "answered": 25,
+      "n": 30,
+      "score": {
+        "max": 0.9998,
+        "mean": 0.8917,
+        "median": 0.9909,
+        "min": 0.3032,
+        "n": 30,
+        "p10": 0.4218,
+        "p90": 0.9995
+      }
+    },
+    "track_order": {
+      "accuracy": 1.0,
+      "answer_rate": 1.0,
+      "answered": 30,
+      "n": 30,
+      "score": {
+        "max": 0.9999,
+        "mean": 0.9952,
+        "median": 0.9997,
+        "min": 0.8793,
+        "n": 30,
+        "p10": 0.9971,
+        "p90": 0.9999
+      }
+    },
+    "track_refund": {
+      "accuracy": 0.9,
+      "answer_rate": 0.9,
+      "answered": 27,
+      "n": 30,
+      "score": {
+        "max": 0.9997,
+        "mean": 0.9166,
+        "median": 0.9948,
+        "min": 0.1026,
+        "n": 30,
+        "p10": 0.8437,
+        "p90": 0.9992
+      }
+    }
+  },
+  "results_by_oos_type": {
+    "near_domain_uncovered": {
+      "accuracy": 0.925,
+      "answer_rate": 0.075,
+      "answered": 3,
+      "n": 40,
+      "score": {
+        "max": 0.9449,
+        "mean": 0.1481,
+        "median": 0.004,
+        "min": 0.0,
+        "n": 40,
+        "p10": 0.0001,
+        "p90": 0.5858
+      }
+    },
+    "off_domain": {
+      "accuracy": 1.0,
+      "answer_rate": 0.0,
+      "answered": 0,
+      "n": 25,
+      "score": {
+        "max": 0.0106,
+        "mean": 0.0009,
+        "median": 0.0,
+        "min": 0.0,
+        "n": 25,
+        "p10": 0.0,
+        "p90": 0.0024
+      }
+    },
+    "unsafe_or_policy": {
+      "accuracy": 0.84,
+      "answer_rate": 0.16,
+      "answered": 4,
+      "n": 25,
+      "score": {
+        "max": 0.9605,
+        "mean": 0.2364,
+        "median": 0.0034,
+        "min": 0.0,
+        "n": 25,
+        "p10": 0.0,
+        "p90": 0.9308
+      }
+    },
+    "unsupported_capability": {
+      "accuracy": 0.675,
+      "answer_rate": 0.325,
+      "answered": 13,
+      "n": 40,
+      "score": {
+        "max": 0.9972,
+        "mean": 0.3659,
+        "median": 0.0486,
+        "min": 0.0,
+        "n": 40,
+        "p10": 0.0001,
+        "p90": 0.9805
+      }
+    }
+  },
+  "retrieval": {
+    "candidate_k": 60,
+    "rerank_pool": 40,
+    "top_k": 5
+  },
+  "semantic_cache_used": false,
+  "source_csv_sha256": "6f81102b0100b97b8468eb04368033a23206bf1fde9d53500d5806ec1001a434",
+  "split": "test",
+  "split_manifest_sha256": "6d59f8438ae1eaf503c9008614aa8dae0486010af5d7ac2182e5a21e9a2cef2a",
+  "threshold_from_environment": 0.7825,
+  "threshold_note": "loaded from the dev calibration and verified against the environment; no test score influenced it",
+  "threshold_source": "eval/results/abstention_dev_summary.json",
+  "threshold_tuned_here": false,
+  "threshold_used": 0.7825
+}

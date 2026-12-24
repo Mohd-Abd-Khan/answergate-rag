@@ -1,0 +1,234 @@
+{
+  "backup_archive": "<redacted-backup-archive>.zip",
+  "backup_sha256": "2bc90a722589bf19478936173288586e6cb41009d922aaddf024de05dcd6a7a6",
+  "created_at_utc": "2026-08-02T14:10:12.988393+00:00",
+  "explicitly_retained": [
+    {
+      "classification": "required_documentation_and_provenance",
+      "decision": "KEEP",
+      "path": "eval/negatives.txt",
+      "reason": "Looks legacy but is live: it is the migration source for the 15 original out-of-scope questions, and three current files depend on it - eval/generate_negative_ground_truth.py:32 (LEGACY_NEGATIVES), tests/test_negatives.py:51 (asserts every legacy negative was migrated with provenance), and setup.py:20 (REQUIRED file list). Deleting it fails a test."
+    },
+    {
+      "classification": "required_build_source",
+      "decision": "KEEP",
+      "path": "setup.py",
+      "reason": "CLI entry point with no importers, which the safety rules explicitly protect. It is the one-shot bootstrap for a fresh clone and was updated to generate the split before building. Not referenced by README - a documentation gap fixed in this cleanup, not a reason to delete."
+    },
+    {
+      "classification": "required_build_source",
+      "decision": "KEEP",
+      "path": "data/Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv",
+      "reason": "19.2 MB and gitignored, but required to rebuild documents, the store and the split. Its SHA-256 is pinned in eval/split_manifest.json and verified on every build. Explicitly protected by the safety rules."
+    },
+    {
+      "classification": "required_persistent_artifact",
+      "decision": "KEEP",
+      "path": "eval/results/*",
+      "reason": "Ground Truth V1 evidence: per-query records, summaries, error tables and the final report. Explicitly protected by the safety rules."
+    },
+    {
+      "classification": "required_persistent_artifact",
+      "decision": "KEEP",
+      "path": "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50",
+      "reason": "The ACTIVE vector segment of collection 048d7300, proven by the segments table."
+    },
+    {
+      "classification": "test_asset",
+      "decision": "KEEP",
+      "path": "smoke_test.py",
+      "reason": "CLI entry point, no importers. Named in the active architecture list and provides the only end-to-end offline check of the assistant."
+    }
+  ],
+  "git_commit": "9a3554c6c3866b8f942994cf5655d8349f0afda7",
+  "method": [
+    "git ls-files",
+    "git grep over tracked and untracked files",
+    "Python AST import analysis",
+    "importlib.import_module string extraction",
+    "spec_from_file_location scan",
+    "subprocess argv scan",
+    "README/setup/test reference search",
+    "__main__ entry-point detection",
+    "SHA-256 duplicate detection",
+    "notebook output and execution_count inspection",
+    "Chroma SQLite segments table inspection"
+  ],
+  "removal_candidates": [
+    {
+      "classification": "obsolete_unexecuted_experiment_notebook",
+      "deletion_risk": "low",
+      "exists": true,
+      "notes": "Three ideas present only here (paired bootstrap test, INJECT_OUTDATED staleness fixture, title-indexing leakage ablation) were extracted to eval/DEFERRED_IDEAS.md before removal. Full file preserved in the backup zip.",
+      "path": "grounded-rag-v2.ipynb",
+      "reason": "Never executed: 35 code cells, 0 stored outputs, 0 execution_count values. No file in the repository imports, runs, or names it - a full-text search over tracked and untracked files returns zero references, including README. Its evaluation design (dev/test split, gold_doc labels, sibling docs, hit@k, MRR, bootstrap CI, abstention calibration) is implemented and executed in eval/. Its config also targets a different pipeline (bge-base, SIM_THRESHOLD 0.88, CANDIDATE_K 100), so its numbers would not describe the deployed store.",
+      "references_found": [],
+      "regenerable": false,
+      "size_bytes": 77777,
+      "superseded_by": "eval/evaluate_retrieval.py, eval/evaluate_answerability.py, eval/export_ground_truth.py, calibrate.py",
+      "validation_required": [
+        "pytest",
+        "orchestrator --all",
+        "smoke_test --offline"
+      ]
+    },
+    {
+      "classification": "obsolete_superseded_builder",
+      "deletion_risk": "low",
+      "exists": true,
+      "path": "build_chroma.py",
+      "reason": "Legacy self-contained store builder fully superseded by 05_create_chroma_store.py. Zero references outside its own docstring. Not in the setup.py REQUIRED list, not in README, not imported, not used by tests. Writes corpus_version.txt, which does not exist in the repository, so its output was never kept. Critically it is not merely dead but actively dangerous: it hard-codes EMBED_MODEL=BAAI/bge-base-en-v1.5 (768-dim) while the live store is bge-small (384-dim), targets the same DB_PATH (chroma_db) and the same collection name (support_docs), supports --reset, and has no concept of the corpus/dev/test split. Running it would delete the leakage-free store and replace it with a dimension-incompatible, fully leaked one.",
+      "references_found": [
+        "build_chroma.py:5-7 (own docstring usage examples)"
+      ],
+      "regenerable": false,
+      "size_bytes": 10552,
+      "superseded_by": "05_create_chroma_store.py + 01_documents.py (split-aware)",
+      "validation_required": [
+        "pytest",
+        "05_create_chroma_store.py --help",
+        "smoke_test --offline"
+      ]
+    },
+    {
+      "classification": "orphan_hnsw_segment_directory",
+      "deletion_risk": "medium",
+      "exists": true,
+      "path": "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17",
+      "reason": "Not referenced by the active database. chroma_db/chroma.sqlite3 has exactly one collection (048d7300-51cb-4c07-85e2-8ee2c4ef5ba0, dim 384) and its segments table lists exactly two segments: vector 33998058-193e-4642-97f8-0dc043d6cb50 and metadata 13fa03e4-2be4-43f4-a5f4-a90fe13b3607. This directory UUID appears in neither. It is a leftover HNSW index from a pre-split build discarded by --reset.",
+      "references_found": [
+        "git index only (tracked from the initial commit)"
+      ],
+      "regenerable": true,
+      "size_bytes": 168100,
+      "superseded_by": "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50 (active vector segment)",
+      "validation_required": [
+        "reopen Chroma",
+        "count chunks == 432",
+        "real retrieval query",
+        "corpus_version == d4e8e694dafb7088",
+        "pytest",
+        "smoke_test --offline"
+      ]
+    },
+    {
+      "classification": "orphan_hnsw_segment_directory",
+      "deletion_risk": "medium",
+      "exists": true,
+      "path": "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8",
+      "reason": "Same evidence as the other orphan: UUID absent from the segments table of the active chroma.sqlite3. Leftover from a superseded build.",
+      "references_found": [
+        "git index only (tracked from the initial commit)"
+      ],
+      "regenerable": true,
+      "size_bytes": 168100,
+      "superseded_by": "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50 (active vector segment)",
+      "validation_required": [
+        "reopen Chroma",
+        "count chunks == 432",
+        "real retrieval query",
+        "corpus_version == d4e8e694dafb7088",
+        "pytest",
+        "smoke_test --offline"
+      ]
+    },
+    {
+      "classification": "regenerable_local_cache",
+      "deletion_risk": "low",
+      "exists": true,
+      "path": "cache_db",
+      "reason": "Semantic answer cache. Gitignored by design (the answer cache is local and disposable). 08_memory.SemanticCache.__init__ calls mkdir(parents=True, exist_ok=True) and get_or_create_collection, so it is recreated on next use. Its 2 stored entries carry a corpus_version from the pre-split build and are already rejected as stale by SemanticCache._fresh(), so nothing live is lost.",
+      "references_found": [
+        "08_memory.py:42 CACHE_PATH",
+        ".gitignore:9",
+        "README.md:58,92"
+      ],
+      "regenerable": true,
+      "size_bytes": 381092,
+      "superseded_by": "",
+      "validation_required": [
+        "Assistant() recreates cache_db",
+        "smoke_test --offline"
+      ]
+    },
+    {
+      "classification": "temporary_log",
+      "deletion_risk": "low",
+      "exists": true,
+      "path": "eval/results/_build_log.txt",
+      "reason": "Console transcript captured with tee during the corpus rebuild. Every fact in it (per-intent sentence counts, document and chunk totals, corpus version, build parameters) is recorded structurally in eval/results/corpus_build_result.json and eval/corpus_build_manifest.json. Already excluded from the final report file listing by its underscore prefix.",
+      "references_found": [],
+      "regenerable": true,
+      "size_bytes": 2971,
+      "superseded_by": "eval/results/corpus_build_result.json",
+      "validation_required": [
+        "final report still lists all result files"
+      ]
+    },
+    {
+      "classification": "regenerable_local_cache",
+      "deletion_risk": "low",
+      "exists": true,
+      "path": "__pycache__",
+      "reason": "Python bytecode cache; gitignored; regenerated on import.",
+      "references_found": [
+        ".gitignore:2"
+      ],
+      "regenerable": true,
+      "size_bytes": 90259,
+      "superseded_by": "",
+      "validation_required": [
+        "pytest"
+      ]
+    },
+    {
+      "classification": "regenerable_local_cache",
+      "deletion_risk": "low",
+      "exists": true,
+      "path": "eval/__pycache__",
+      "reason": "Python bytecode cache; gitignored; regenerated on import.",
+      "references_found": [
+        ".gitignore:2"
+      ],
+      "regenerable": true,
+      "size_bytes": 43841,
+      "superseded_by": "",
+      "validation_required": [
+        "pytest"
+      ]
+    },
+    {
+      "classification": "regenerable_local_cache",
+      "deletion_risk": "low",
+      "exists": true,
+      "path": "tests/__pycache__",
+      "reason": "Python bytecode cache; gitignored; regenerated on import.",
+      "references_found": [
+        ".gitignore:2"
+      ],
+      "regenerable": true,
+      "size_bytes": 137299,
+      "superseded_by": "",
+      "validation_required": [
+        "pytest"
+      ]
+    },
+    {
+      "classification": "regenerable_local_cache",
+      "deletion_risk": "low",
+      "exists": true,
+      "path": ".pytest_cache",
+      "reason": "pytest run cache; self-ignored via its own .gitignore; regenerated on next run.",
+      "references_found": [],
+      "regenerable": true,
+      "size_bytes": 3221,
+      "superseded_by": "",
+      "validation_required": [
+        "pytest"
+      ]
+    }
+  ],
+  "repository_root": "<repository-root>",
+  "schema_version": "1.0",
+  "total_removal_bytes": 1083212
+}

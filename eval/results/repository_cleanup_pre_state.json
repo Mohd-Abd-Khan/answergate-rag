@@ -1,0 +1,517 @@
+{
+  "backup": {
+    "entries": 81,
+    "excludes": [
+      ".git/",
+      ".venv/",
+      "venv/",
+      "__pycache__/",
+      ".pytest_cache/",
+      ".ipynb_checkpoints/",
+      "*.pyc",
+      "*.pyo"
+    ],
+    "note": "Contains .env; its contents are never printed or reported.",
+    "path": "<redacted-backup-archive>.zip",
+    "sha256": "2bc90a722589bf19478936173288586e6cb41009d922aaddf024de05dcd6a7a6",
+    "verified_readable": true
+  },
+  "cache_bytes": 274620,
+  "cache_file_count": 24,
+  "file_count": 81,
+  "files": {
+    ".env": {
+      "mtime_utc": "2026-08-02T11:54:52.514246+00:00",
+      "sha256": "04cc9059c91fd14ed51eb52d4ff498f1bc63e8cf061312f7ec0d106f130adcba",
+      "size": 747
+    },
+    ".env.example": {
+      "mtime_utc": "2026-08-02T11:54:52.516250+00:00",
+      "sha256": "db5d8cb831fffb8606ee88e8a60d7065fb3c459d95ae91b261487dfcf74e929f",
+      "size": 693
+    },
+    ".gitignore": {
+      "mtime_utc": "2026-07-25T06:03:56.173131+00:00",
+      "sha256": "5c095143456d96a11256f0c92d1617d40818b9fd19b3db44f33b15e1c3d6101d",
+      "size": 234
+    },
+    "01_documents.py": {
+      "mtime_utc": "2026-08-02T11:37:20.396974+00:00",
+      "sha256": "5d09a33015ef8054098072d5ef856e5ddd1156ae380fe74cf51686ef66dd84c6",
+      "size": 15412
+    },
+    "02_preprocessing.py": {
+      "mtime_utc": "2026-07-25T06:03:56.176580+00:00",
+      "sha256": "ea56795d124747c85d78fd949fd10b981cc936caadade13ee3c83dcc9312fc51",
+      "size": 1418
+    },
+    "03_chunking.py": {
+      "mtime_utc": "2026-08-02T11:37:33.287241+00:00",
+      "sha256": "08cf61f76589c04b6161bdc8cf353177ddb892cb556631a77fa110e60de8c823",
+      "size": 2656
+    },
+    "04_vector_representation.py": {
+      "mtime_utc": "2026-07-25T06:03:56.181617+00:00",
+      "sha256": "353001ecb872378e799c82417ada68af12ae7da063bc1ca16ebf32771ad70f53",
+      "size": 8078
+    },
+    "05_create_chroma_store.py": {
+      "mtime_utc": "2026-08-02T11:38:05.769305+00:00",
+      "sha256": "471f75298e09992834768bb0052c4e2ddde9d53231987f909cc49b1f6b6007e5",
+      "size": 7789
+    },
+    "06_retrieve_context.py": {
+      "mtime_utc": "2026-07-25T06:03:56.184611+00:00",
+      "sha256": "d1dbaecac886d508b9b61dd4704ef512b3c0f0f555f5862585f0786ce6d0050a",
+      "size": 3271
+    },
+    "07_prompting.py": {
+      "mtime_utc": "2026-07-25T06:03:56.190841+00:00",
+      "sha256": "faac11d1e229be98694957b4a60859a4ce661f5b7578c28ff50763c328647863",
+      "size": 4713
+    },
+    "08_memory.py": {
+      "mtime_utc": "2026-07-25T06:57:44.612288+00:00",
+      "sha256": "291b2532d9a700cc49364b4e1ee17abaa6779a2515468aea458eeb71ad59b403",
+      "size": 10502
+    },
+    "09_assistant.py": {
+      "mtime_utc": "2026-07-25T06:47:08.697464+00:00",
+      "sha256": "50e860140b779a55a41265bb046f30029e894924b9d265b4b7f06a024c68045a",
+      "size": 4163
+    },
+    "README.md": {
+      "mtime_utc": "2026-08-02T13:55:00.390295+00:00",
+      "sha256": "02dc47cc8b23b1f5a145facc64d85505564a6c16ac5437fb99f4e9919b17875f",
+      "size": 18231
+    },
+    "_bootstrap.py": {
+      "mtime_utc": "2026-07-25T06:03:56.201135+00:00",
+      "sha256": "04eef6bbb805df226c609cd6894f4fdd1bb6ef83b5a1e3efcdaa573043ea2d91",
+      "size": 525
+    },
+    "build_chroma.py": {
+      "mtime_utc": "2026-07-24T14:43:13.292579+00:00",
+      "sha256": "d442377b587b1f71964dc3f32f3241a06e00dce76389036195044d3635b79d68",
+      "size": 10552
+    },
+    "cache_db/1c779d9b-fd8a-4c87-a0f9-010484493300/data_level0.bin": {
+      "mtime_utc": "2026-08-02T12:56:00.502745+00:00",
+      "sha256": "29c45719c4d01bd9f4a3bac4b858b6dd8e05faee8c5601fbdf21d93e386019b9",
+      "size": 167600
+    },
+    "cache_db/1c779d9b-fd8a-4c87-a0f9-010484493300/header.bin": {
+      "mtime_utc": "2026-08-02T12:56:00.502745+00:00",
+      "sha256": "a0e81c3b22454233bc12d0762f06dcca48261a75231cf87c79b75e69a6c00150",
+      "size": 100
+    },
+    "cache_db/1c779d9b-fd8a-4c87-a0f9-010484493300/length.bin": {
+      "mtime_utc": "2026-08-02T12:56:00.502745+00:00",
+      "sha256": "702cc0b4446f735279673cab9061eb319ee679f6da61e018674ac02fac0ca97f",
+      "size": 400
+    },
+    "cache_db/1c779d9b-fd8a-4c87-a0f9-010484493300/link_lists.bin": {
+      "mtime_utc": "2026-08-02T12:56:00.502745+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "cache_db/chroma.sqlite3": {
+      "mtime_utc": "2026-08-02T13:53:54.941593+00:00",
+      "sha256": "7e53e5a16565123f312321e4ac8fddffaa721f10e08a974aa0da6d71674c0bf3",
+      "size": 212992
+    },
+    "calibrate.py": {
+      "mtime_utc": "2026-08-02T11:45:32.060259+00:00",
+      "sha256": "f4933fdbc09c30348b7cd0144f71b5cb776541a3e35d22bb7d1ed691b0533cb5",
+      "size": 13499
+    },
+    "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50/data_level0.bin": {
+      "mtime_utc": "2026-08-02T13:53:54.883118+00:00",
+      "sha256": "9f4bcc1be1c2019ac91606992532c24f87ee03211cc765fa96bc3dadc6019a5b",
+      "size": 167600
+    },
+    "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50/header.bin": {
+      "mtime_utc": "2026-08-02T13:53:54.883118+00:00",
+      "sha256": "a0e81c3b22454233bc12d0762f06dcca48261a75231cf87c79b75e69a6c00150",
+      "size": 100
+    },
+    "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50/length.bin": {
+      "mtime_utc": "2026-08-02T13:53:54.883118+00:00",
+      "sha256": "f0d67fa3630bd8936fb2fd3ac0872549b40b394e2a6c789ee670ad5f54943b01",
+      "size": 400
+    },
+    "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50/link_lists.bin": {
+      "mtime_utc": "2026-08-02T13:53:54.883118+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/data_level0.bin": {
+      "mtime_utc": "2026-07-25T06:36:44.524576+00:00",
+      "sha256": "1030d15eb25cca50bd295f29756282c7c4e66099d0690a29f8d48c2d57b88c60",
+      "size": 167600
+    },
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/header.bin": {
+      "mtime_utc": "2026-07-25T06:36:44.524576+00:00",
+      "sha256": "a0e81c3b22454233bc12d0762f06dcca48261a75231cf87c79b75e69a6c00150",
+      "size": 100
+    },
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/length.bin": {
+      "mtime_utc": "2026-07-25T06:36:44.524576+00:00",
+      "sha256": "00412de42faf32ba8be51f54a340f84358b3fff15bbdea5dcdfe0077680ca218",
+      "size": 400
+    },
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/link_lists.bin": {
+      "mtime_utc": "2026-07-25T06:36:44.524576+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/data_level0.bin": {
+      "mtime_utc": "2026-08-02T11:38:32.915127+00:00",
+      "sha256": "7c0f51a076a0fd4642434b96b9da3d94a744508721899606c954302a2efb2045",
+      "size": 167600
+    },
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/header.bin": {
+      "mtime_utc": "2026-08-02T11:38:32.915127+00:00",
+      "sha256": "a0e81c3b22454233bc12d0762f06dcca48261a75231cf87c79b75e69a6c00150",
+      "size": 100
+    },
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/length.bin": {
+      "mtime_utc": "2026-08-02T11:38:32.915127+00:00",
+      "sha256": "2e54ed82e88807dc133f13ea78854c17345188c704d2d5f4a625a7b66f8e09fe",
+      "size": 400
+    },
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/link_lists.bin": {
+      "mtime_utc": "2026-08-02T11:38:32.914126+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "chroma_db/chroma.sqlite3": {
+      "mtime_utc": "2026-08-02T13:53:54.864999+00:00",
+      "sha256": "380971a57807b3b0305025e683c72799f648daddce22b6bbcd7eae394af501be",
+      "size": 6496256
+    },
+    "data/Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv": {
+      "mtime_utc": "2024-03-18T17:25:02+00:00",
+      "sha256": "6f81102b0100b97b8468eb04368033a23206bf1fde9d53500d5806ec1001a434",
+      "size": 19202474
+    },
+    "documents.json": {
+      "mtime_utc": "2026-08-02T11:40:21.768035+00:00",
+      "sha256": "0e04e6286d23da7f10b54a48b41ef53ef43a54a8fffeb89468cb658042091f07",
+      "size": 359066
+    },
+    "eval/_evalcommon.py": {
+      "mtime_utc": "2026-08-02T11:34:37.907418+00:00",
+      "sha256": "ebadd203d6bd445da2403e097e3cc9b89dc989d8c16b1316c5c7ab3168fe06c3",
+      "size": 10684
+    },
+    "eval/corpus_build_manifest.json": {
+      "mtime_utc": "2026-08-02T11:40:12.569459+00:00",
+      "sha256": "ffaec4483245b4f78e0f252a4d2423408490891135d2ffed5d3be79139d49e18",
+      "size": 356014
+    },
+    "eval/evaluate_answerability.py": {
+      "mtime_utc": "2026-08-02T12:48:34.991585+00:00",
+      "sha256": "6671b72adfa14c5e616b84a08d6a2ae8376fd4c4caf3d4eb50aa279347b15a13",
+      "size": 12307
+    },
+    "eval/evaluate_retrieval.py": {
+      "mtime_utc": "2026-08-02T12:48:32.995157+00:00",
+      "sha256": "c5a2a074fced4cfc1ad30120381746be8a10726257a658b763fdddddcd016635",
+      "size": 13617
+    },
+    "eval/export_ground_truth.py": {
+      "mtime_utc": "2026-08-02T12:48:45.170867+00:00",
+      "sha256": "198f56ed315d71d9dabb53a9f7d6728bc0509765d1a079e63bbecf68af62fa51",
+      "size": 12526
+    },
+    "eval/generate_negative_ground_truth.py": {
+      "mtime_utc": "2026-08-02T11:42:06.745512+00:00",
+      "sha256": "557647fbee7aa9f3736464a5bf4ea39bc070c16385a53b5d8852ef219febe71c",
+      "size": 22779
+    },
+    "eval/generate_splits.py": {
+      "mtime_utc": "2026-08-02T11:35:32.544907+00:00",
+      "sha256": "a492a37e0b6bbdfe0bb83fdca3b8b2102eaa1a0969498fda4cc478c7d912477d",
+      "size": 12535
+    },
+    "eval/ground_truth_manifest.json": {
+      "mtime_utc": "2026-08-02T12:52:09.640682+00:00",
+      "sha256": "e6a360368e1be4e41b098923640b5fa661a10583a662a99f8d8e996a98e147d5",
+      "size": 4351
+    },
+    "eval/negative_ground_truth_manifest.json": {
+      "mtime_utc": "2026-08-02T11:42:44.845129+00:00",
+      "sha256": "81d731531a3d8222685b825386d7c237cb6b18bcbaf5531160af367930273352",
+      "size": 1672
+    },
+    "eval/negatives.txt": {
+      "mtime_utc": "2026-07-25T06:26:56.106256+00:00",
+      "sha256": "cb455c3af490fea108f8a70eb5634b297ff73740a4760785cc1effc63dc7d79c",
+      "size": 650
+    },
+    "eval/out_of_scope_ground_truth_dev.jsonl": {
+      "mtime_utc": "2026-08-02T11:42:44.808619+00:00",
+      "sha256": "8a230a3577fbe8588bc8b0d025919263ef547ae286587a7be6104b5e23b05ac3",
+      "size": 24874
+    },
+    "eval/out_of_scope_ground_truth_test.jsonl": {
+      "mtime_utc": "2026-08-02T11:42:44.809613+00:00",
+      "sha256": "3dc44de1668572797e422ee39bca15ba4e821ca597e306aed54d6548e0dee892",
+      "size": 49631
+    },
+    "eval/results/_build_log.txt": {
+      "mtime_utc": "2026-08-02T11:40:21.973562+00:00",
+      "sha256": "1baed0fab844e36f736d158918cc1ba3829ee4a4d4c2d28e5045e268f8f5664d",
+      "size": 2971
+    },
+    "eval/results/abstention_dev_per_query.jsonl": {
+      "mtime_utc": "2026-08-02T13:01:13.373217+00:00",
+      "sha256": "1390f2646d7a768c63a1459b878ac7dec126c17392b68a48dec3abd85f9f4478",
+      "size": 284053
+    },
+    "eval/results/abstention_dev_summary.json": {
+      "mtime_utc": "2026-08-02T13:01:13.440076+00:00",
+      "sha256": "acbd74735ee095b7899eb364442a5f46e13fb8757d2691b3f36272e1bb238f0f",
+      "size": 3578
+    },
+    "eval/results/abstention_threshold_candidates.csv": {
+      "mtime_utc": "2026-08-02T13:01:13.376219+00:00",
+      "sha256": "9a86a1997d5f412c5b44929998d633da84e23c760544bcae1ca5c56b62cc3578",
+      "size": 23771
+    },
+    "eval/results/answerability_test_errors.csv": {
+      "mtime_utc": "2026-08-02T13:53:02.139302+00:00",
+      "sha256": "a83f77d042cf99de214df9b4234d0b0c1fb45795024ff63aa64d4ec6443ff00c",
+      "size": 11520
+    },
+    "eval/results/answerability_test_per_query.jsonl": {
+      "mtime_utc": "2026-08-02T13:53:02.138375+00:00",
+      "sha256": "d8548f20da21ba96ecafa2bb1e276cc9a12ccaa04d2a708eaf19353473a73fc4",
+      "size": 453766
+    },
+    "eval/results/answerability_test_summary.json": {
+      "mtime_utc": "2026-08-02T13:53:02.236097+00:00",
+      "sha256": "00c9a86df550aa829dbe83e321e70ae82af4a63928dcf5a62342f364307426a2",
+      "size": 16512
+    },
+    "eval/results/corpus_build_result.json": {
+      "mtime_utc": "2026-08-02T11:40:21.963023+00:00",
+      "sha256": "b209ca04657ff26abc44f0ac6d8d24c5b51505e1a6e2334d6c04f43f467c18c4",
+      "size": 4272
+    },
+    "eval/results/final_ground_truth_report.json": {
+      "mtime_utc": "2026-08-02T13:54:14.767663+00:00",
+      "sha256": "519e45e2ad9a70b94fab02fdd2cd742e7b7bc76fab14e7baa6f106e4fbdd62d5",
+      "size": 16831
+    },
+    "eval/results/final_ground_truth_report.md": {
+      "mtime_utc": "2026-08-02T13:54:14.767663+00:00",
+      "sha256": "6c63e0c125c42bd4644f21c12b7b2c0322833305757b5fe26f8de9cf3f4810a7",
+      "size": 3691
+    },
+    "eval/results/pre_execution_state.json": {
+      "mtime_utc": "2026-08-02T11:33:41.563659+00:00",
+      "sha256": "9c42a5c6b2902130a9b840ee64c27be4ece03088ebc23cba38859218798c957f",
+      "size": 1612
+    },
+    "eval/results/retrieval_dev_full_errors.csv": {
+      "mtime_utc": "2026-08-02T13:13:34.195598+00:00",
+      "sha256": "703d973753a72f5c4df1f6132e1108381db6ab2b6b8311a4af0fe6d31d77ce04",
+      "size": 4822
+    },
+    "eval/results/retrieval_dev_full_per_query.jsonl": {
+      "mtime_utc": "2026-08-02T13:13:34.194602+00:00",
+      "sha256": "2476dc494c459217fcef83e51e3ba3da630a9fac59854d98ce97e38e36b26380",
+      "size": 667429
+    },
+    "eval/results/retrieval_dev_full_summary.json": {
+      "mtime_utc": "2026-08-02T13:13:34.254831+00:00",
+      "sha256": "5ad5864104b3b55767c87936a8a3d540ca298941a7f8f3f603bc7d481e1da5d0",
+      "size": 6810
+    },
+    "eval/results/retrieval_test_full_errors.csv": {
+      "mtime_utc": "2026-08-02T13:33:09.919583+00:00",
+      "sha256": "0fba710d3f91e80e3c683152160e8cfa01a26936faf5980c4981d72fded45e38",
+      "size": 7118
+    },
+    "eval/results/retrieval_test_full_per_query.jsonl": {
+      "mtime_utc": "2026-08-02T13:33:09.918581+00:00",
+      "sha256": "c2190793b9804b7a94bf68134cd8c612308265764c1e6fd30dca791ca778f9a2",
+      "size": 1003752
+    },
+    "eval/results/retrieval_test_full_summary.json": {
+      "mtime_utc": "2026-08-02T13:33:09.968421+00:00",
+      "sha256": "be3732aff120ac4af769539fb5e88107551bcdf419c39de884d973c357c32482",
+      "size": 6906
+    },
+    "eval/retrieval_ground_truth_dev.jsonl": {
+      "mtime_utc": "2026-08-02T12:52:09.515575+00:00",
+      "sha256": "e98988f7adfdb2ac2abbeabab6f8f6b9d5a839d5f727719c891263bb70d1b250",
+      "size": 1068344
+    },
+    "eval/retrieval_ground_truth_test.jsonl": {
+      "mtime_utc": "2026-08-02T12:52:09.613768+00:00",
+      "sha256": "5a0bca9ac9263c2dac7322aac9ee3692a897664551fb281926089e03190b871c",
+      "size": 1583976
+    },
+    "eval/run_ground_truth_pipeline.py": {
+      "mtime_utc": "2026-08-02T12:47:33.586372+00:00",
+      "sha256": "d613ac559f2a7bc32b8b897056b1865e1319afde4e7f5c9a7d8ca1988dbc897f",
+      "size": 20819
+    },
+    "eval/split_manifest.json": {
+      "mtime_utc": "2026-08-02T11:35:37.358363+00:00",
+      "sha256": "889a339a15105fac523518c9ea760677783907f4a8699156460af0e265bcd610",
+      "size": 7228
+    },
+    "eval/splits.jsonl": {
+      "mtime_utc": "2026-08-02T11:35:37.356358+00:00",
+      "sha256": "61f0b26a5f48e4cb018c05c74f454dc57309166a2ec77813c656d0999dcfee68",
+      "size": 9766005
+    },
+    "grounded-rag-v2.ipynb": {
+      "mtime_utc": "2026-07-24T14:24:36.883936+00:00",
+      "sha256": "089f4e870835ac5fd7b07548d287c5ba7fe3d342d9e74e3c97dc1883e998b146",
+      "size": 77777
+    },
+    "requirements.txt": {
+      "mtime_utc": "2026-07-25T06:03:56.208472+00:00",
+      "sha256": "b616166538d23023359547810438efa4f980831718c2423c56d3f826127a2703",
+      "size": 464
+    },
+    "setup.py": {
+      "mtime_utc": "2026-08-02T12:56:46.272905+00:00",
+      "sha256": "1551ca41f7288652282029e8ba8e7f796b0b229c02316b856b846399ae3a18f5",
+      "size": 3656
+    },
+    "smoke_test.py": {
+      "mtime_utc": "2026-08-02T12:55:00.450542+00:00",
+      "sha256": "cc910e755d25e2cce5bd02dcb6568c3f90065c6aee8dbad4fbf797e387c40685",
+      "size": 5686
+    },
+    "streamlit_app.py": {
+      "mtime_utc": "2026-07-25T06:03:56.214888+00:00",
+      "sha256": "dd7b89e053a86f03e5836095c81f448d234d67c8264755da5b5f68e5cc852501",
+      "size": 3919
+    },
+    "tests/conftest.py": {
+      "mtime_utc": "2026-08-02T11:48:29.044419+00:00",
+      "sha256": "331460c5cf58aa35ceeaee236687bcb620c36b4820844304c46b1962faa7f53d",
+      "size": 1910
+    },
+    "tests/test_corpus_build.py": {
+      "mtime_utc": "2026-08-02T11:49:28.077196+00:00",
+      "sha256": "fcc2d43495fc028fe22d3de25ef12cfc775548ce8f344770a8b5fc4fb3688981",
+      "size": 4895
+    },
+    "tests/test_ground_truth.py": {
+      "mtime_utc": "2026-08-02T11:49:51.391443+00:00",
+      "sha256": "06e723c25b5c63b0c0c2709445a8039fe284c603c2d01c547dd94c43ae66f3e1",
+      "size": 4388
+    },
+    "tests/test_negatives.py": {
+      "mtime_utc": "2026-08-02T11:50:51.719857+00:00",
+      "sha256": "e70aab5ecdd6f63a7aee8b46dbee5cdddc78942bfada61ba864c26f9078b2462",
+      "size": 2764
+    },
+    "tests/test_pipeline_guards.py": {
+      "mtime_utc": "2026-08-02T12:51:52.490574+00:00",
+      "sha256": "7e78a52b97127aefb8ca009f2c3f8b07ae0584e9ac925566215148558636a13d",
+      "size": 8230
+    },
+    "tests/test_splits.py": {
+      "mtime_utc": "2026-08-02T11:49:05.656837+00:00",
+      "sha256": "c98cef8fdce20b9f96020eb8e5cbc73fe74a86ec4c61472a402c306fbec365e7",
+      "size": 3728
+    }
+  },
+  "git_branch": "main",
+  "git_commit": "9a3554c6c3866b8f942994cf5655d8349f0afda7",
+  "git_status_short": " M .env.example\n M 01_documents.py\n M 03_chunking.py\n M 05_create_chroma_store.py\n M README.md\n M calibrate.py\n M chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/data_level0.bin\n M chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/length.bin\n M chroma_db/chroma.sqlite3\n M documents.json\n M setup.py\n M smoke_test.py\n?? chroma_db/33998058-193e-4642-97f8-0dc043d6cb50/\n?? eval/_evalcommon.py\n?? eval/corpus_build_manifest.json\n?? eval/evaluate_answerability.py\n?? eval/evaluate_retrieval.py\n?? eval/export_ground_truth.py\n?? eval/generate_negative_ground_truth.py\n?? eval/generate_splits.py\n?? eval/ground_truth_manifest.json\n?? eval/negative_ground_truth_manifest.json\n?? eval/out_of_scope_ground_truth_dev.jsonl\n?? eval/out_of_scope_ground_truth_test.jsonl\n?? eval/results/\n?? eval/retrieval_ground_truth_dev.jsonl\n?? eval/retrieval_ground_truth_test.jsonl\n?? eval/run_ground_truth_pipeline.py\n?? eval/split_manifest.json\n?? eval/splits.jsonl\n?? tests/\n",
+  "python_executable": "python.exe (Python 3.11.9)",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "repository_root": "<repository-root>",
+  "timestamp_utc": "2026-08-02T14:04:36.158953+00:00",
+  "total_bytes_excluding_caches": 42650514,
+  "tracked_file_count": 31,
+  "tracked_files": [
+    ".env.example",
+    ".gitignore",
+    "01_documents.py",
+    "02_preprocessing.py",
+    "03_chunking.py",
+    "04_vector_representation.py",
+    "05_create_chroma_store.py",
+    "06_retrieve_context.py",
+    "07_prompting.py",
+    "08_memory.py",
+    "09_assistant.py",
+    "README.md",
+    "_bootstrap.py",
+    "build_chroma.py",
+    "calibrate.py",
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/data_level0.bin",
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/header.bin",
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/length.bin",
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/link_lists.bin",
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/data_level0.bin",
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/header.bin",
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/length.bin",
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/link_lists.bin",
+    "chroma_db/chroma.sqlite3",
+    "documents.json",
+    "eval/negatives.txt",
+    "grounded-rag-v2.ipynb",
+    "requirements.txt",
+    "setup.py",
+    "smoke_test.py",
+    "streamlit_app.py"
+  ],
+  "untracked_file_count": 43,
+  "untracked_files": [
+    "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50/data_level0.bin",
+    "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50/header.bin",
+    "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50/length.bin",
+    "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50/link_lists.bin",
+    "eval/_evalcommon.py",
+    "eval/corpus_build_manifest.json",
+    "eval/evaluate_answerability.py",
+    "eval/evaluate_retrieval.py",
+    "eval/export_ground_truth.py",
+    "eval/generate_negative_ground_truth.py",
+    "eval/generate_splits.py",
+    "eval/ground_truth_manifest.json",
+    "eval/negative_ground_truth_manifest.json",
+    "eval/out_of_scope_ground_truth_dev.jsonl",
+    "eval/out_of_scope_ground_truth_test.jsonl",
+    "eval/results/_build_log.txt",
+    "eval/results/abstention_dev_per_query.jsonl",
+    "eval/results/abstention_dev_summary.json",
+    "eval/results/abstention_threshold_candidates.csv",
+    "eval/results/answerability_test_errors.csv",
+    "eval/results/answerability_test_per_query.jsonl",
+    "eval/results/answerability_test_summary.json",
+    "eval/results/corpus_build_result.json",
+    "eval/results/final_ground_truth_report.json",
+    "eval/results/final_ground_truth_report.md",
+    "eval/results/pre_execution_state.json",
+    "eval/results/retrieval_dev_full_errors.csv",
+    "eval/results/retrieval_dev_full_per_query.jsonl",
+    "eval/results/retrieval_dev_full_summary.json",
+    "eval/results/retrieval_test_full_errors.csv",
+    "eval/results/retrieval_test_full_per_query.jsonl",
+    "eval/results/retrieval_test_full_summary.json",
+    "eval/retrieval_ground_truth_dev.jsonl",
+    "eval/retrieval_ground_truth_test.jsonl",
+    "eval/run_ground_truth_pipeline.py",
+    "eval/split_manifest.json",
+    "eval/splits.jsonl",
+    "tests/conftest.py",
+    "tests/test_corpus_build.py",
+    "tests/test_ground_truth.py",
+    "tests/test_negatives.py",
+    "tests/test_pipeline_guards.py",
+    "tests/test_splits.py"
+  ]
+}

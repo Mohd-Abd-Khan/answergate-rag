@@ -1,0 +1,280 @@
+{
+  "bootstrap": {
+    "method": "percentile",
+    "n_boot": 2000,
+    "seed": 13
+  },
+  "chunk_level_metrics": "not computed - V1 has no chunk labels",
+  "chunks_indexed": 432,
+  "confidence_intervals_95": {
+    "document_context_recall": [
+      0.9691,
+      0.9877
+    ],
+    "hit_rate_at_1": [
+      0.9074,
+      0.9432
+    ],
+    "hit_rate_at_3": [
+      0.984,
+      0.9975
+    ],
+    "hit_rate_at_5": [
+      1.0,
+      1.0
+    ],
+    "mrr": [
+      0.9489,
+      0.9686
+    ]
+  },
+  "context": {
+    "context_tokens": 900,
+    "max_per_doc": 2,
+    "max_sources": 4,
+    "min_score_ratio": 0.55
+  },
+  "context_metrics": {
+    "document_context_precision": 0.707,
+    "document_context_recall": 0.979,
+    "mean_context_tokens": 433.8346,
+    "mean_number_of_sources": 2.6593,
+    "mean_top_score": 0.9047,
+    "no_context_rate": 0.0,
+    "stale_blocked_count": 0
+  },
+  "context_source": "06_retrieve_context.build_context()",
+  "corpus_version": "815b00f52729de7b",
+  "created_at_utc": "2026-12-24T00:19:31.788329+00:00",
+  "elapsed_seconds": 11705.8,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "error_count": 60,
+  "external_llm_called": false,
+  "git_commit": "8384e2dbf17b714f3706010abe84b0c8ebca7036",
+  "ground_truth_file": "eval/retrieval_ground_truth_test.jsonl",
+  "ground_truth_sha256": "95fcf249e237139dd3dcddaa18353fb0bb621fa174dc4338a1d32a4f52165d5f",
+  "k": 5,
+  "lenient_metrics_diagnostic_only": {
+    "hit_rate_at_1": 0.9926,
+    "hit_rate_at_3": 0.9988,
+    "hit_rate_at_5": 1.0,
+    "mrr": 0.996
+  },
+  "lenient_note": "diagnostic_only - a same-category sibling counts as correct. The strict metrics are the official result.",
+  "limited_to": null,
+  "mean_latency_ms": 14451.55,
+  "mode": "full",
+  "official": true,
+  "per_intent": {
+    "cancel_order": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 0.9667,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.9778,
+      "n": 30
+    },
+    "change_order": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 0.9667,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.9833,
+      "n": 30
+    },
+    "change_shipping_address": {
+      "document_context_recall": 0.9667,
+      "hit_rate_at_1": 0.9667,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.9833,
+      "n": 30
+    },
+    "check_cancellation_fee": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 1.0,
+      "hit_rate_at_3": 1.0,
+      "mrr": 1.0,
+      "n": 30
+    },
+    "check_invoice": {
+      "document_context_recall": 0.9667,
+      "hit_rate_at_1": 0.7667,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.8833,
+      "n": 30
+    },
+    "check_payment_methods": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 1.0,
+      "hit_rate_at_3": 1.0,
+      "mrr": 1.0,
+      "n": 30
+    },
+    "check_refund_policy": {
+      "document_context_recall": 0.9667,
+      "hit_rate_at_1": 0.9667,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.9833,
+      "n": 30
+    },
+    "complaint": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 1.0,
+      "hit_rate_at_3": 1.0,
+      "mrr": 1.0,
+      "n": 30
+    },
+    "contact_customer_service": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 0.9,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.95,
+      "n": 30
+    },
+    "contact_human_agent": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 0.9667,
+      "hit_rate_at_3": 0.9667,
+      "mrr": 0.975,
+      "n": 30
+    },
+    "create_account": {
+      "document_context_recall": 0.9333,
+      "hit_rate_at_1": 0.8333,
+      "hit_rate_at_3": 0.9667,
+      "mrr": 0.8956,
+      "n": 30
+    },
+    "delete_account": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 1.0,
+      "hit_rate_at_3": 1.0,
+      "mrr": 1.0,
+      "n": 30
+    },
+    "delivery_options": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 1.0,
+      "hit_rate_at_3": 1.0,
+      "mrr": 1.0,
+      "n": 30
+    },
+    "delivery_period": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 0.9667,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.9833,
+      "n": 30
+    },
+    "edit_account": {
+      "document_context_recall": 0.9667,
+      "hit_rate_at_1": 0.8,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.9,
+      "n": 30
+    },
+    "get_invoice": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 0.8333,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.9167,
+      "n": 30
+    },
+    "get_refund": {
+      "document_context_recall": 0.9333,
+      "hit_rate_at_1": 0.7333,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.8667,
+      "n": 30
+    },
+    "newsletter_subscription": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 1.0,
+      "hit_rate_at_3": 1.0,
+      "mrr": 1.0,
+      "n": 30
+    },
+    "payment_issue": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 1.0,
+      "hit_rate_at_3": 1.0,
+      "mrr": 1.0,
+      "n": 30
+    },
+    "place_order": {
+      "document_context_recall": 0.9333,
+      "hit_rate_at_1": 0.9333,
+      "hit_rate_at_3": 0.9667,
+      "mrr": 0.9511,
+      "n": 30
+    },
+    "recover_password": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 1.0,
+      "hit_rate_at_3": 1.0,
+      "mrr": 1.0,
+      "n": 30
+    },
+    "registration_problems": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 1.0,
+      "hit_rate_at_3": 1.0,
+      "mrr": 1.0,
+      "n": 30
+    },
+    "review": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 0.9667,
+      "hit_rate_at_3": 0.9667,
+      "mrr": 0.975,
+      "n": 30
+    },
+    "set_up_shipping_address": {
+      "document_context_recall": 0.9667,
+      "hit_rate_at_1": 0.8667,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.9333,
+      "n": 30
+    },
+    "switch_account": {
+      "document_context_recall": 0.8,
+      "hit_rate_at_1": 0.6333,
+      "hit_rate_at_3": 0.9,
+      "mrr": 0.775,
+      "n": 30
+    },
+    "track_order": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 0.9333,
+      "hit_rate_at_3": 1.0,
+      "mrr": 0.9667,
+      "n": 30
+    },
+    "track_refund": {
+      "document_context_recall": 1.0,
+      "hit_rate_at_1": 1.0,
+      "hit_rate_at_3": 1.0,
+      "mrr": 1.0,
+      "n": 30
+    }
+  },
+  "query_count": 810,
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "retrieval": {
+    "candidate_k": 60,
+    "rerank_pool": 40,
+    "top_k": 5
+  },
+  "retrieval_source": "04_vector_representation.hybrid_search()",
+  "section_level_metrics": "not computed - V1 has no section labels",
+  "semantic_cache_used": false,
+  "source_csv_sha256": "6f81102b0100b97b8468eb04368033a23206bf1fde9d53500d5806ec1001a434",
+  "split": "test",
+  "split_manifest_sha256": "6d59f8438ae1eaf503c9008614aa8dae0486010af5d7ac2182e5a21e9a2cef2a",
+  "strict_metrics": {
+    "category_accuracy_at_1": 0.9926,
+    "hit_rate_at_1": 0.9259,
+    "hit_rate_at_3": 0.9914,
+    "hit_rate_at_5": 1.0,
+    "mrr": 0.9592,
+    "recall_at_5": 1.0
+  }
+}

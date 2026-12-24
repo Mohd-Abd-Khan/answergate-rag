@@ -1,0 +1,61 @@
+query_id,question,expected_intent,expected_document_id,retrieved_top_document_id,retrieved_top_intent,sibling_miss,strict_rank,lenient_rank,top_score,context_recall,flags
+test_q_000005,I need help cacneling order order number,cancel_order,0,25,track_order,1,3,1,0.971987,1,BZ
+test_q_000047,question about correcting purchase order number,change_order,1,0,cancel_order,1,2,1,0.997535,1,BL
+test_q_000070,I want support chanigng my delivery address,change_shipping_address,2,23,set_up_shipping_address,1,2,1,0.257345,0,BLZ
+test_q_000122,where can I locate bill #37777?,check_invoice,4,15,get_invoice,1,2,1,0.784353,1,BIL
+test_q_000123,how can I check my fucking bill from person name?,check_invoice,4,15,get_invoice,1,2,1,0.997211,1,BILW
+test_q_000124,find my bill #85632,check_invoice,4,15,get_invoice,1,2,1,0.847693,0,BL
+test_q_000137,what do I have to do to locate the bill from person name?,check_invoice,4,15,get_invoice,1,2,1,0.999727,1,BIL
+test_q_000138,I don't know how I can find the invoices from person name,check_invoice,4,15,get_invoice,1,2,1,0.998474,1,BMZ
+test_q_000143,checking invoice #85632,check_invoice,4,15,get_invoice,1,2,1,0.849023,1,BK
+test_q_000144,I have to look for the bills from person name,check_invoice,4,15,get_invoice,1,2,1,0.999728,1,BLM
+test_q_000209,where do i check ur goddamn money bafk guarantee,check_refund_policy,6,18,payment_issue,0,2,2,9.6e-05,0,BILQWZ
+test_q_000248,can ya help me speak wih customer assistance,contact_customer_service,8,9,contact_human_agent,1,2,1,0.588872,1,BILQZ
+test_q_000252,how to speak to customer support ?,contact_customer_service,8,9,contact_human_agent,1,2,1,0.998501,1,BILZ
+test_q_000253,I am trying to speak to fucking customer support,contact_customer_service,8,9,contact_human_agent,1,2,1,0.79915,1,BLW
+test_q_000290,contact somebodh,contact_human_agent,9,16,get_refund,0,4,2,4.6e-05,1,BLZ
+test_q_000307,new premium account,create_account,10,24,switch_account,1,2,1,0.994875,1,BKL
+test_q_000308,I want help creating a pro account,create_account,10,21,registration_problems,1,3,1,0.890067,1,B
+test_q_000312,"I am not registered, how to open a pro account with you?",create_account,10,21,registration_problems,1,3,1,0.834259,0,BCEIL
+test_q_000313,wanna ope a premium account could i get some help,create_account,10,24,switch_account,1,2,1,0.598146,1,BCILPQZ
+test_q_000316,I want a pro account,create_account,10,14,edit_account,1,5,1,0.8182,0,BLZ
+test_q_000408,I want assistanc to see when my purchase is going to arrive,delivery_period,13,25,track_order,0,2,2,0.990059,1,BLZ
+test_q_000421,change information on standard account,edit_account,14,11,delete_account,1,2,1,0.949174,1,BKL
+test_q_000430,pudate account category account,edit_account,14,24,switch_account,1,2,1,0.793119,1,BKLZ
+test_q_000434,change information on standardaccount,edit_account,14,11,delete_account,1,2,1,0.014997,0,BKLZ
+test_q_000436,change details on gold account,edit_account,14,24,switch_account,1,2,1,0.994606,1,BKLM
+test_q_000443,change info on gold account,edit_account,14,24,switch_account,1,2,1,0.996012,1,BKLQ
+test_q_000444,changing info on gold account,edit_account,14,24,switch_account,1,2,1,0.995181,1,BKLQ
+test_q_000454,can I get the bill from person name?,get_invoice,15,4,check_invoice,1,2,1,0.999798,1,BIL
+test_q_000466,getting invoice,get_invoice,15,4,check_invoice,1,2,1,0.993482,1,BK
+test_q_000474,want assistance to get the invoice #00108,get_invoice,15,4,check_invoice,1,2,1,0.930658,1,BQ
+test_q_000477,assistance to dowmload the invoice from person name,get_invoice,15,4,check_invoice,1,2,1,0.942571,1,BLZ
+test_q_000479,how do I get invoice #37777?,get_invoice,15,4,check_invoice,1,2,1,0.980415,1,BI
+test_q_000481,I need assistance to demand a reimbursement,get_refund,16,6,check_refund_policy,1,2,1,0.999419,1,BL
+test_q_000487,"I have paid currency symbolrefund amount for an order, how oculd I receive a refund?",get_refund,16,26,track_refund,1,2,1,0.911271,0,BCEILMPVZ
+test_q_000491,can you help me request an restitution of my money?,get_refund,16,26,track_refund,1,2,1,0.996111,1,BILZ
+test_q_000496,"I paid currency symbolrefund amount for an article, I want help getting a rebate",get_refund,16,26,track_refund,1,2,1,0.967849,1,BCLM
+test_q_000503,"I paid currency symbolrefund amount for this product, assistance to receive a refund",get_refund,16,26,track_refund,1,2,1,0.995847,1,BCLM
+test_q_000506,"I have paid currency symbolrefund amount for a product, I want mydamn reimbursement",get_refund,16,26,track_refund,1,2,1,0.938112,0,BCELMVWZ
+test_q_000507,i have paid currency symbolrefund amount for a product where to receive a rebate,get_refund,16,26,track_refund,1,2,1,0.986056,1,BCEILMQV
+test_q_000509,i need help to request a refund,get_refund,16,6,check_refund_policy,1,2,1,0.99968,1,BLQ
+test_q_000574,where can i order somedthing,place_order,19,25,track_order,1,3,1,0.107134,0,BILQZ
+test_q_000583,order anitem,place_order,19,25,track_order,1,5,1,0.001222,0,BLZ
+test_q_000672,can uhelp me to leave fedeback for ur company,review,22,11,delete_account,0,4,4,2.1e-05,1,BILQZ
+test_q_000695,support setting up my shipoing address,set_up_shipping_address,23,2,change_shipping_address,1,2,1,0.991837,1,BLZ
+test_q_000698,"my new shipping address is invalid, how could I do it?",set_up_shipping_address,23,2,change_shipping_address,1,2,1,0.995442,1,BCILP
+test_q_000705,the shipping address is not valid,set_up_shipping_address,23,2,change_shipping_address,1,2,1,0.990076,1,BEL
+test_q_000719,is it possible to neter a goddamn shipping address,set_up_shipping_address,23,2,change_shipping_address,1,2,1,0.016879,0,BILQWZ
+test_q_000722,can you help me to change to the standard account?,switch_account,24,11,delete_account,1,4,1,0.985278,0,BIL
+test_q_000723,help me change to the account category account,switch_account,24,14,edit_account,1,2,1,0.99979,1,BL
+test_q_000725,I want help using the freemium account,switch_account,24,14,edit_account,1,4,1,0.986633,0,B
+test_q_000726,could I change to the goddamn standard account?,switch_account,24,11,delete_account,1,3,1,0.416339,0,BILPW
+test_q_000733,how do I use the freemium profile?,switch_account,24,14,edit_account,1,3,1,0.933749,0,BIL
+test_q_000737,help me to use the platinum profile,switch_account,24,14,edit_account,1,2,1,0.872412,1,BL
+test_q_000738,i dont know how to change to the platinum account,switch_account,24,14,edit_account,1,2,1,0.988125,1,BLQ
+test_q_000739,help to use the freemium account,switch_account,24,10,create_account,1,3,1,0.982503,1,B
+test_q_000740,I want assistance to use the standard profile,switch_account,24,10,create_account,1,2,1,0.422387,0,BL
+test_q_000746,i need help to use the platinum progile,switch_account,24,14,edit_account,1,4,1,0.303242,0,BLQZ
+test_q_000747,I need assistance to use the platinum profile,switch_account,24,14,edit_account,1,2,1,0.953784,1,BL
+test_q_000758,how to see purchase order number current status?,track_order,25,13,delivery_period,0,2,2,0.999649,1,BIL
+test_q_000780,how to check the status of purchase order number?,track_order,25,13,delivery_period,0,2,2,0.9998,1,BIL

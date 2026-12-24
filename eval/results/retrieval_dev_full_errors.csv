@@ -1,0 +1,42 @@
+query_id,question,expected_intent,expected_document_id,retrieved_top_document_id,retrieved_top_intent,sibling_miss,strict_rank,lenient_rank,top_score,context_recall,flags
+dev_q_000026,I want t update order order number,change_order,1,25,track_order,1,2,1,0.988785,1,BLZ
+dev_q_000047,my adddress changed how can i update it,change_shipping_address,2,14,edit_account,0,2,2,0.847126,0,BCILQZ
+dev_q_000083,I have got to locate hte bills from person name,check_invoice,4,15,get_invoice,1,2,1,0.99811,1,BLMZ
+dev_q_000089,i cannot find the invoice from person name find it for me,check_invoice,4,15,get_invoice,1,2,1,0.995519,1,BCELQ
+dev_q_000093,need to find bill #85632,check_invoice,4,15,get_invoice,1,2,1,0.744017,1,BLQ
+dev_q_000095,how can I locate my invoices from person name?,check_invoice,4,15,get_invoice,1,2,1,0.999639,1,BILM
+dev_q_000096,I do not know what I have to do to look for the bill #12588,check_invoice,4,15,get_invoice,1,2,1,0.465507,1,BEL
+dev_q_000100,find the bill #37777,check_invoice,4,15,get_invoice,1,2,1,0.651436,0,BL
+dev_q_000135,help me seeing in which cases can I ask for my money back,check_refund_policy,6,16,get_refund,1,2,1,0.893771,1,BL
+dev_q_000219,new pro account,create_account,10,14,edit_account,1,4,1,0.81871,0,BKL
+dev_q_000273,I am calling to check when my purchase is going to arrive,delivery_period,13,25,track_order,0,2,2,0.997021,1,BL
+dev_q_000278,i need assistance checking when my parcel is gonna arrive,delivery_period,13,25,track_order,0,2,2,0.999001,1,BLQ
+dev_q_000290,modify account type accunt,edit_account,14,24,switch_account,1,2,1,0.950856,1,BKLZ
+dev_q_000296,update details on premium account,edit_account,14,24,switch_account,1,2,1,0.997401,1,BKLM
+dev_q_000300,pudate standard account,edit_account,14,10,create_account,1,4,1,0.014526,0,BKLZ
+dev_q_000301,getting invoices from person name,get_invoice,15,4,check_invoice,1,2,1,0.998678,1,BKM
+dev_q_000302,send me mybill from person name,get_invoice,15,4,check_invoice,1,2,1,0.078771,1,BLZ
+dev_q_000304,want assistance to get the bills from person name,get_invoice,15,4,check_invoice,1,2,1,0.999307,1,BLMQ
+dev_q_000308,i try to get the invoice from person name,get_invoice,15,4,check_invoice,1,2,1,0.999748,1,BQ
+dev_q_000309,i have to get my damn invoice from person name i need help,get_invoice,15,4,check_invoice,1,2,1,0.994224,1,BCLQW
+dev_q_000319,what do I need to do to get my goddamn bill from person name?,get_invoice,15,4,check_invoice,1,2,1,0.997257,1,BILW
+dev_q_000325,how can I obtain my money back?,get_refund,16,6,check_refund_policy,1,2,1,0.538822,1,BIL
+dev_q_000331,"I paid currency symbolrefund amount for this order, could you help me get a rebate?",get_refund,16,26,track_refund,1,2,1,0.993943,1,BCILMP
+dev_q_000332,"I paid currency symbolrefund amount for this product, I need to get a rebate",get_refund,16,26,track_refund,1,2,1,0.984071,1,BCLM
+dev_q_000336,when am I obtaining a refund?,get_refund,16,6,check_refund_policy,1,2,1,0.743716,1,BIL
+dev_q_000387,"I have to order a bloody product, how can I do it?",place_order,19,1,change_order,1,2,1,0.035384,1,BCILW
+dev_q_000390,need help to order several of ur artcle,place_order,19,1,change_order,1,2,1,0.093804,0,BLMQZ
+dev_q_000464,need to subit my new shipping address will uhelp me,set_up_shipping_address,23,2,change_shipping_address,1,2,1,0.782539,1,BCILPQZ
+dev_q_000465,y is not my delivery address valid,set_up_shipping_address,23,2,change_shipping_address,1,2,1,0.057337,1,BELQ
+dev_q_000481,help to use the standard profile,switch_account,24,10,create_account,1,2,1,0.05569,0,BL
+dev_q_000483,how do I use the freemium account?,switch_account,24,10,create_account,1,2,1,0.995388,1,BI
+dev_q_000484,could you help me to use the standard profile?,switch_account,24,10,create_account,1,2,1,0.104657,0,BILP
+dev_q_000490,use platinum account,switch_account,24,14,edit_account,1,4,1,0.97052,0,BK
+dev_q_000493,I don't know what to do to change to the premium account,switch_account,24,11,delete_account,1,2,1,0.996698,1,BL
+dev_q_000494,i have got to use the standard profile i need help,switch_account,24,10,create_account,1,2,1,0.255904,0,BCLQ
+dev_q_000495,what do i need to do to change to the pro account,switch_account,24,11,delete_account,1,3,1,0.997884,1,BILQ
+dev_q_000496,"I have got to use the standard profile, help me",switch_account,24,10,create_account,1,2,1,0.266238,0,BCL
+dev_q_000497,i need help to use the standard profile,switch_account,24,10,create_account,1,2,1,0.444515,0,BLQ
+dev_q_000500,use platinum acdcount,switch_account,24,11,delete_account,1,4,1,0.00161,0,BKZ
+dev_q_000509,where do i see the status of purchase order number,track_order,25,13,delivery_period,0,2,2,0.999195,1,BILQ
+dev_q_000517,where can i track order order number,track_order,25,13,delivery_period,0,2,2,0.999619,1,BIQ

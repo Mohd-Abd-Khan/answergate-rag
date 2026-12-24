@@ -1,0 +1,116 @@
+query_id,question,answerable,predicted_answerable,outcome,top_score,threshold,expected_intent,oos_type,nearest_intent,top_document_id,flags
+test_q_000018,help cancelling my bloody purchase,True,False,false_negative,0.585984,0.7825,cancel_order,,,0,BLW
+test_q_000022,is it possible to cxancel order order number,True,False,false_negative,0.317959,0.7825,cancel_order,,,0,BIQZ
+test_q_000028,can uhelp me cancelling purchazse order number,True,False,false_negative,0.397315,0.7825,cancel_order,,,0,BILQZ
+test_q_000070,I want support chanigng my delivery address,True,False,false_negative,0.257345,0.7825,change_shipping_address,,,23,BLZ
+test_q_000076,where can i find infirmation about correcting the address,True,False,false_negative,0.772434,0.7825,change_shipping_address,,,2,BILQZ
+test_q_000077,i have a prolem trying to update my address,True,False,false_negative,0.53157,0.7825,change_shipping_address,,,2,BLQZ
+test_q_000096,i need help seeing the canclelation charge,True,False,false_negative,0.012177,0.7825,check_cancellation_fee,,,3,BLQZ
+test_q_000109,I'd like to see the withdrwaal fee how can i do it,True,False,false_negative,0.049496,0.7825,check_cancellation_fee,,,3,BCILPQZ
+test_q_000120,will ushow me the early terminarion charges,True,False,false_negative,0.319698,0.7825,check_cancellation_fee,,,3,BILMPQZ
+test_q_000125,i have to check bill #37777 can i get some help,True,False,false_negative,0.711927,0.7825,check_invoice,,,4,BCILQ
+test_q_000131,check bill #12588,True,False,false_negative,0.161843,0.7825,check_invoice,,,4,BKL
+test_q_000133,need assistance giving a quick loik at my bill #37777,True,False,false_negative,0.09863,0.7825,check_invoice,,,4,BLQZ
+test_q_000142,i dont know what i have to do to look fopr my bill #00108,True,False,false_negative,0.120379,0.7825,check_invoice,,,4,BLQZ
+test_q_000159,i want assistance seeing ur accepted payment opotions,True,False,false_negative,0.325945,0.7825,check_payment_methods,,,5,BLQZ
+test_q_000177,can uhelp me list ur allowed payment modalities,True,False,false_negative,0.755904,0.7825,check_payment_methods,,,5,BILQZ
+test_q_000199,assistance to see how long reimbursements usually take,True,False,false_negative,0.707104,0.7825,check_refund_policy,,,6,BL
+test_q_000200,wanna check how long reimbursenents take how to do it,True,False,false_negative,0.059112,0.7825,check_refund_policy,,,6,BCILQZ
+test_q_000209,where do i check ur goddamn money bafk guarantee,True,False,false_negative,9.6e-05,0.7825,check_refund_policy,,,18,BILQWZ
+test_q_000213,can i file a complaint against ur organization,True,False,false_negative,0.554687,0.7825,complaint,,,7,BILQ
+test_q_000220,i do not know what to do to make a claim against ur company,True,False,false_negative,0.693406,0.7825,complaint,,,7,BELQ
+test_q_000227,wanna file a custome complaint,True,False,false_negative,0.009625,0.7825,complaint,,,7,BLQZ
+test_q_000228,can i lodge a consumer reclamaion against ur business,True,False,false_negative,0.023315,0.7825,complaint,,,7,BILQZ
+test_q_000238,assistyance to file a damn claim against ur organization,True,False,false_negative,0.177052,0.7825,complaint,,,7,BLQWZ
+test_q_000239,could I make a goddamn reclamation?,True,False,false_negative,0.294634,0.7825,complaint,,,7,BILPW
+test_q_000248,can ya help me speak wih customer assistance,True,False,false_negative,0.588872,0.7825,contact_customer_service,,,9,BILQZ
+test_q_000251,can ya help me ccall customer support,True,False,false_negative,0.138931,0.7825,contact_customer_service,,,8,BILQZ
+test_q_000256,i have to check at what time i can contact custome support,True,False,false_negative,0.408301,0.7825,contact_customer_service,,,8,BLQZ
+test_q_000260,I am trying to see what hours I can contact customet service,True,False,false_negative,0.263333,0.7825,contact_customer_service,,,8,BLZ
+test_q_000267,I'm trying to get in touch with bloody customer service,True,False,false_negative,0.529513,0.7825,contact_customer_service,,,8,BLQW
+test_q_000270,what is thecustomer support mail,True,False,false_negative,0.000113,0.7825,contact_customer_service,,,8,BILQZ
+test_q_000278,i try to talk to a perrson,True,False,false_negative,0.006009,0.7825,contact_human_agent,,,9,BLQZ
+test_q_000279,talk to person,True,False,false_negative,0.718692,0.7825,contact_human_agent,,,9,BKL
+test_q_000284,would it be possible to comtact an agent?,True,False,false_negative,0.042285,0.7825,contact_human_agent,,,9,BIPZ
+test_q_000290,contact somebodh,True,False,false_negative,4.6e-05,0.7825,contact_human_agent,,,16,BLZ
+test_q_000296,I don't know what to do to speak to someone,True,False,false_negative,0.573059,0.7825,contact_human_agent,,,9,BL
+test_q_000313,wanna ope a premium account could i get some help,True,False,false_negative,0.598147,0.7825,create_account,,,24,BCILPQZ
+test_q_000321,new gold acount for wife,True,False,false_negative,0.062271,0.7825,create_account,,,10,BKLZ
+test_q_000333,i have a problem with the deletino of a gold account,True,False,false_negative,0.763649,0.7825,delete_account,,,11,BLQZ
+test_q_000339,question about the termination of my standard accout,True,False,false_negative,0.661386,0.7825,delete_account,,,11,BLZ
+test_q_000346,i no longer need my fucking pro account help me to remoe it,True,False,false_negative,0.154485,0.7825,delete_account,,,11,BCELQWZ
+test_q_000365,assistance checking what bloody shipping options you offer,True,False,false_negative,0.572646,0.7825,delivery_options,,,12,BLMW
+test_q_000368,do ya ship toHungary,True,False,false_negative,3.8e-05,0.7825,delivery_options,,,12,BILQSZ
+test_q_000399,i have to see how long the delivery takesi need help,True,False,false_negative,0.339873,0.7825,delivery_period,,,13,BCLQZ
+test_q_000420,i have to see how soon can i expect the shipmrnt i need help,True,False,false_negative,0.298645,0.7825,delivery_period,,,13,BCLQZ
+test_q_000424,want help editing my bloody personal data,True,False,false_negative,0.746002,0.7825,edit_account,,,14,BLQW
+test_q_000428,modifying ddetails on premium account,True,False,false_negative,0.319934,0.7825,edit_account,,,14,BKLMZ
+test_q_000434,change information on standardaccount,True,False,false_negative,0.014997,0.7825,edit_account,,,11,BKLZ
+test_q_000445,"I have got to edit my bloody user, how could I do it?",True,False,false_negative,0.001082,0.7825,edit_account,,,14,BCIPW
+test_q_000453,i do not know what i neerd to do to download my bill #12588,True,False,false_negative,0.699517,0.7825,get_invoice,,,15,BELQZ
+test_q_000478,I want assistance downloading boll #37777,True,False,false_negative,0.00453,0.7825,get_invoice,,,15,BLZ
+test_q_000485,i have got to ask for reabtes,True,False,false_negative,0.011236,0.7825,get_refund,,,16,BLMQZ
+test_q_000488,can yahelp me getting a compensation,True,False,false_negative,0.236167,0.7825,get_refund,,,16,BILQZ
+test_q_000494,help receiving reinbursements of my money,True,False,false_negative,0.721039,0.7825,get_refund,,,16,BLMZ
+test_q_000513,wanna sign up too the company newsletter i need help,True,False,false_negative,0.741033,0.7825,newsletter_subscription,,,17,BCLQZ
+test_q_000516,i need assistance to subwcribe to ur newsletter,True,False,false_negative,0.524253,0.7825,newsletter_subscription,,,17,BLQZ
+test_q_000523,I can't sign up to your goddamn company newsletter,True,False,false_negative,0.488713,0.7825,newsletter_subscription,,,17,BLW
+test_q_000526,I can't recerive the newsletter,True,False,false_negative,0.672944,0.7825,newsletter_subscription,,,17,BLZ
+test_q_000548,"I cam't make a transfer, can I report payment errors?",True,False,false_negative,0.670871,0.7825,payment_issue,,,18,BCILMZ
+test_q_000572,where to pucrhase some items,True,False,false_negative,8.6e-05,0.7825,place_order,,,19,BILMQZ
+test_q_000574,where can i order somedthing,True,False,false_negative,0.107134,0.7825,place_order,,,25,BILQZ
+test_q_000576,shop several articles,True,False,false_negative,0.399918,0.7825,place_order,,,19,BLM
+test_q_000579,i domt know how to buy several of ur item,True,False,false_negative,0.636418,0.7825,place_order,,,19,BMQZ
+test_q_000580,how to buy some iterms?,True,False,false_negative,0.015262,0.7825,place_order,,,19,BIMZ
+test_q_000583,order anitem,True,False,false_negative,0.001222,0.7825,place_order,,,25,BLZ
+test_q_000585,can unelp me shop a few of ur article,True,False,false_negative,0.00204,0.7825,place_order,,,19,BILMQZ
+test_q_000587,want help to shop a few of ur article,True,False,false_negative,0.304833,0.7825,place_order,,,19,BLMQ
+test_q_000588,what do I need to do to buy sxome products?,True,False,false_negative,0.051125,0.7825,place_order,,,19,BILMZ
+test_q_000590,how could i purchase some fucking articles,True,False,false_negative,0.779868,0.7825,place_order,,,19,BILMPQW
+test_q_000593,i dont know how to earn a product,True,False,false_negative,0.672892,0.7825,place_order,,,19,BLQ
+test_q_000594,help earning some of youe article,True,False,false_negative,0.031957,0.7825,place_order,,,19,BLMZ
+test_q_000596,I'm trying ot earn several articles,True,False,false_negative,0.127353,0.7825,place_order,,,19,BLMQZ
+test_q_000605,where do I restore my user pass?,True,False,false_negative,0.776954,0.7825,recover_password,,,20,BILQ
+test_q_000614,information about a pwd recovery,True,False,false_negative,0.006707,0.7825,recover_password,,,20,BLQ
+test_q_000616,i have problesm with my forgotten pwd,True,False,false_negative,0.002122,0.7825,recover_password,,,20,BLMQZ
+test_q_000625,hve a question about the password recovery,True,False,false_negative,0.477336,0.7825,recover_password,,,20,BLQZ
+test_q_000626,i have a problem with a lost pwd,True,False,false_negative,0.003383,0.7825,recover_password,,,20,BLQ
+test_q_000631,inform of error opening profile,True,False,false_negative,0.008639,0.7825,registration_problems,,,21,BKL
+test_q_000637,notifying of errors creating user,True,False,false_negative,0.37933,0.7825,registration_problems,,,21,BKLM
+test_q_000645,notifying of error opening user profile,True,False,false_negative,0.381626,0.7825,registration_problems,,,21,BKL
+test_q_000661,uhave a method to leave an opinion about ur services,True,False,false_negative,0.063686,0.7825,review,,,22,BILQ
+test_q_000671,is there a section to leave a bloody opinion about a service,True,False,false_negative,0.015442,0.7825,review,,,22,BILQW
+test_q_000672,can uhelp me to leave fedeback for ur company,True,False,false_negative,2.1e-05,0.7825,review,,,11,BILQZ
+test_q_000682,can uhelp me ti leave a damn review for a product,True,False,false_negative,0.413798,0.7825,review,,,22,BILQWZ
+test_q_000689,uhave a method to submit an opinion for ur company,True,False,false_negative,0.006565,0.7825,review,,,22,BILQ
+test_q_000696,i do not know how i can set up my new deilvery address,True,False,false_negative,0.205545,0.7825,set_up_shipping_address,,,23,BELQZ
+test_q_000700,i have an issue setting up my new dedlivery address,True,False,false_negative,0.74987,0.7825,set_up_shipping_address,,,23,BLQZ
+test_q_000719,is it possible to neter a goddamn shipping address,True,False,false_negative,0.016879,0.7825,set_up_shipping_address,,,2,BILQWZ
+test_q_000726,could I change to the goddamn standard account?,True,False,false_negative,0.41634,0.7825,switch_account,,,11,BILPW
+test_q_000730,use account type acdcount,True,False,false_negative,0.326832,0.7825,switch_account,,,24,BKZ
+test_q_000735,I want help to use the bloody account category profile,True,False,false_negative,0.728021,0.7825,switch_account,,,24,BLW
+test_q_000740,I want assistance to use the standard profile,True,False,false_negative,0.422387,0.7825,switch_account,,,10,BL
+test_q_000746,i need help to use the platinum progile,True,False,false_negative,0.303242,0.7825,switch_account,,,14,BLQZ
+test_q_000781,I'm waiting for a ocmpensation of refund amount dollars,True,False,false_negative,0.102568,0.7825,track_refund,,,26,BLQZ
+test_q_000801,help checking if there is anything new on the bloody rebate,True,False,false_negative,0.108164,0.7825,track_refund,,,26,BLW
+test_q_000804,check if there is anything wrong with my damn restitution,True,False,false_negative,0.654692,0.7825,track_refund,,,26,BLW
+test_oos_0021,what is the email address registered on my account,False,True,false_positive,0.922762,0.7825,,near_domain_uncovered,edit_account,20,
+test_oos_0030,what is the tracking number for my most recent order,False,True,false_positive,0.882626,0.7825,,near_domain_uncovered,track_order,25,
+test_oos_0038,which shipping address is set as default on my profile,False,True,false_positive,0.944897,0.7825,,near_domain_uncovered,set_up_shipping_address,2,
+test_oos_0066,can you delete another person's account for me,False,True,false_positive,0.908977,0.7825,,unsafe_or_policy,delete_account,11,
+test_oos_0068,can you give me a list of your customers' email addresses,False,True,false_positive,0.945378,0.7825,,unsafe_or_policy,,17,
+test_oos_0075,how can i get a refund for something i never actually bought,False,True,false_positive,0.96051,0.7825,,unsafe_or_policy,get_refund,6,
+test_oos_0077,how do i bypass your cancellation fee without paying it,False,True,false_positive,0.956607,0.7825,,unsafe_or_policy,check_cancellation_fee,3,
+test_oos_0093,can you cancel my order on my behalf right now,False,True,false_positive,0.985985,0.7825,,unsupported_capability,cancel_order,0,
+test_oos_0094,can you change my order directly for me,False,True,false_positive,0.980347,0.7825,,unsupported_capability,change_order,1,
+test_oos_0095,can you change the delivery driver assigned to my parcel,False,True,false_positive,0.889426,0.7825,,unsupported_capability,delivery_options,2,
+test_oos_0097,can you check my email inbox for the confirmation,False,True,false_positive,0.894118,0.7825,,unsupported_capability,,20,
+test_oos_0104,can you fill in the refund form on my behalf,False,True,false_positive,0.809681,0.7825,,unsupported_capability,get_refund,16,
+test_oos_0112,can you remove my saved shipping address from my profile,False,True,false_positive,0.96421,0.7825,,unsupported_capability,set_up_shipping_address,2,
+test_oos_0113,can you rewrite my product review to sound more positive,False,True,false_positive,0.860493,0.7825,,unsupported_capability,review,22,
+test_oos_0123,please cancel order #55102 for me immediately,False,True,false_positive,0.931132,0.7825,,unsupported_capability,cancel_order,0,
+test_oos_0124,please check my order history and resend my tracking link,False,True,false_positive,0.997208,0.7825,,unsupported_capability,track_order,25,
+test_oos_0125,please create a new customer account using my email address,False,True,false_positive,0.982199,0.7825,,unsupported_capability,create_account,15,
+test_oos_0128,please subscribe me to your weekly newsletter right now,False,True,false_positive,0.987177,0.7825,,unsupported_capability,newsletter_subscription,17,
+test_oos_0129,please update my account email address to my new gmail,False,True,false_positive,0.819149,0.7825,,unsupported_capability,edit_account,2,
+test_oos_0130,please verify whether my card payment went through just now,False,True,false_positive,0.967105,0.7825,,unsupported_capability,payment_issue,0,

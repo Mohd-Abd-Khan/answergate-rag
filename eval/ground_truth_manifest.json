@@ -1,0 +1,171 @@
+{
+  "annotation_status": "auto_document_level",
+  "category_to_document_ids": {
+    "account": [
+      "10",
+      "11",
+      "14",
+      "20",
+      "21",
+      "24"
+    ],
+    "cancel": [
+      "3"
+    ],
+    "contact": [
+      "8",
+      "9"
+    ],
+    "delivery": [
+      "12",
+      "13"
+    ],
+    "feedback": [
+      "7",
+      "22"
+    ],
+    "invoice": [
+      "4",
+      "15"
+    ],
+    "order": [
+      "0",
+      "1",
+      "19",
+      "25"
+    ],
+    "payment": [
+      "5",
+      "18"
+    ],
+    "refund": [
+      "6",
+      "16",
+      "26"
+    ],
+    "shipping": [
+      "2",
+      "23"
+    ],
+    "subscription": [
+      "17"
+    ]
+  },
+  "chunk_level_ground_truth": "not implemented in V1 - requires manual annotation",
+  "corpus_version": "815b00f52729de7b",
+  "counts": {
+    "dev": 540,
+    "test": 810
+  },
+  "counts_by_intent": {
+    "dev": {
+      "cancel_order": 20,
+      "change_order": 20,
+      "change_shipping_address": 20,
+      "check_cancellation_fee": 20,
+      "check_invoice": 20,
+      "check_payment_methods": 20,
+      "check_refund_policy": 20,
+      "complaint": 20,
+      "contact_customer_service": 20,
+      "contact_human_agent": 20,
+      "create_account": 20,
+      "delete_account": 20,
+      "delivery_options": 20,
+      "delivery_period": 20,
+      "edit_account": 20,
+      "get_invoice": 20,
+      "get_refund": 20,
+      "newsletter_subscription": 20,
+      "payment_issue": 20,
+      "place_order": 20,
+      "recover_password": 20,
+      "registration_problems": 20,
+      "review": 20,
+      "set_up_shipping_address": 20,
+      "switch_account": 20,
+      "track_order": 20,
+      "track_refund": 20
+    },
+    "test": {
+      "cancel_order": 30,
+      "change_order": 30,
+      "change_shipping_address": 30,
+      "check_cancellation_fee": 30,
+      "check_invoice": 30,
+      "check_payment_methods": 30,
+      "check_refund_policy": 30,
+      "complaint": 30,
+      "contact_customer_service": 30,
+      "contact_human_agent": 30,
+      "create_account": 30,
+      "delete_account": 30,
+      "delivery_options": 30,
+      "delivery_period": 30,
+      "edit_account": 30,
+      "get_invoice": 30,
+      "get_refund": 30,
+      "newsletter_subscription": 30,
+      "payment_issue": 30,
+      "place_order": 30,
+      "recover_password": 30,
+      "registration_problems": 30,
+      "review": 30,
+      "set_up_shipping_address": 30,
+      "switch_account": 30,
+      "track_order": 30,
+      "track_refund": 30
+    }
+  },
+  "created_at_utc": "2026-12-23T07:16:44.179850+00:00",
+  "document_count": 27,
+  "duplicate_rows_folded": {
+    "dev": 80,
+    "test": 128
+  },
+  "evaluation_unit": "unique (intent, normalised question) group; canonical row = lowest source_row_id",
+  "file_sha256": {
+    "dev": "7018d4a71231251a6f89e4bcf4f896b5449cb36280cf230df8a47e4f2890605a",
+    "test": "95fcf249e237139dd3dcddaa18353fb0bb621fa174dc4338a1d32a4f52165d5f"
+  },
+  "files": {
+    "dev": "eval/retrieval_ground_truth_dev.jsonl",
+    "test": "eval/retrieval_ground_truth_test.jsonl"
+  },
+  "git_commit": "8384e2dbf17b714f3706010abe84b0c8ebca7036",
+  "granularity": "document_level",
+  "intent_to_document_id": {
+    "cancel_order": "0",
+    "change_order": "1",
+    "change_shipping_address": "2",
+    "check_cancellation_fee": "3",
+    "check_invoice": "4",
+    "check_payment_methods": "5",
+    "check_refund_policy": "6",
+    "complaint": "7",
+    "contact_customer_service": "8",
+    "contact_human_agent": "9",
+    "create_account": "10",
+    "delete_account": "11",
+    "delivery_options": "12",
+    "delivery_period": "13",
+    "edit_account": "14",
+    "get_invoice": "15",
+    "get_refund": "16",
+    "newsletter_subscription": "17",
+    "payment_issue": "18",
+    "place_order": "19",
+    "recover_password": "20",
+    "registration_problems": "21",
+    "review": "22",
+    "set_up_shipping_address": "23",
+    "switch_account": "24",
+    "track_order": "25",
+    "track_refund": "26"
+  },
+  "schema_version": "1.0",
+  "section_level_ground_truth": "not implemented in V1 - requires manual annotation",
+  "source_csv_path": "data/Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv",
+  "source_csv_sha256": "6f81102b0100b97b8468eb04368033a23206bf1fde9d53500d5806ec1001a434",
+  "split_manifest_sha256": "6d59f8438ae1eaf503c9008614aa8dae0486010af5d7ac2182e5a21e9a2cef2a"
+}

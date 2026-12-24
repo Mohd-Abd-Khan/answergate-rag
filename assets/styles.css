@@ -1,0 +1,285 @@
+/* AnswerGate RAG - UI styling.
+ *
+ * Two rules govern everything here:
+ *
+ * 1. Style elements this app owns. Streamlit's internal class names change between
+ *    releases, so the layout is built from custom `ag-*` containers rather than from
+ *    scraped selectors. The few Streamlit hooks used are `data-testid` attributes, which
+ *    are the stable, documented ones.
+ * 2. Never hard-code a foreground or background colour. Colours are rgba overlays and
+ *    `currentColor`, so the same stylesheet reads correctly whether the viewer is in the
+ *    light theme from config.toml or has forced dark mode.
+ */
+
+:root {
+  --ag-brand: #2F6FED;
+  --ag-accent: #0EA5A4;
+  --ag-radius: 14px;
+  --ag-border: 1px solid rgba(128, 138, 160, 0.28);
+  --ag-surface: rgba(128, 138, 160, 0.07);
+  --ag-surface-strong: rgba(128, 138, 160, 0.13);
+  --ag-muted: rgba(127, 135, 155, 0.95);
+}
+
+/* Streamlit floats its own toolbar ("Deploy", the menu) over the top of the main column.
+ * At the default padding the brand header slides underneath it and gets clipped, so the
+ * first element needs to clear the toolbar height rather than sit at the very top. */
+.block-container {
+  padding-top: 4.2rem;
+  padding-bottom: 6rem;
+  max-width: 52rem;
+}
+
+@media (max-width: 640px) {
+  .block-container {
+    padding-top: 3.4rem;
+  }
+}
+
+/* ----------------------------------------------------------------- brand header */
+.ag-header {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  padding: 1.05rem 1.25rem;
+  margin-bottom: 0.4rem;
+  border: var(--ag-border);
+  border-radius: var(--ag-radius);
+  background:
+    linear-gradient(135deg, rgba(47, 111, 237, 0.10), rgba(14, 165, 164, 0.08));
+}
+
+.ag-header__logo {
+  flex: 0 0 auto;
+  line-height: 0;
+}
+
+.ag-header__mark {
+  width: 46px;
+  height: 46px;
+  display: block;
+  border-radius: 12px;
+}
+
+.ag-header__text {
+  min-width: 0;
+}
+
+.ag-header__name {
+  font-size: 1.42rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.ag-header__tagline {
+  font-size: 0.94rem;
+  opacity: 0.78;
+  margin-top: 0.15rem;
+}
+
+.ag-subtitle {
+  font-size: 0.9rem;
+  opacity: 0.72;
+  margin: 0.55rem 0 1.35rem 0.2rem;
+}
+
+/* ----------------------------------------------------------------- welcome card */
+.ag-welcome {
+  border: var(--ag-border);
+  border-radius: var(--ag-radius);
+  background: var(--ag-surface);
+  padding: 1.15rem 1.25rem 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.ag-welcome__title {
+  font-weight: 650;
+  font-size: 1.02rem;
+  margin-bottom: 0.35rem;
+}
+
+.ag-welcome__body {
+  font-size: 0.92rem;
+  opacity: 0.8;
+  line-height: 1.55;
+}
+
+.ag-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+}
+
+.ag-topic {
+  font-size: 0.775rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: var(--ag-border);
+  background: var(--ag-surface-strong);
+  white-space: nowrap;
+}
+
+.ag-eyebrow {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  opacity: 0.62;
+  font-weight: 650;
+  margin: 0.2rem 0 0.5rem 0.15rem;
+}
+
+/* ----------------------------------------------------------------- diagnostics pills */
+.ag-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.15rem 0 0.2rem;
+}
+
+.ag-pill {
+  font-size: 0.735rem;
+  line-height: 1.5;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  border: var(--ag-border);
+  background: var(--ag-surface);
+  opacity: 0.92;
+  white-space: nowrap;
+}
+
+.ag-pill--good {
+  border-color: rgba(16, 160, 120, 0.5);
+  background: rgba(16, 160, 120, 0.12);
+}
+
+.ag-pill--cache {
+  border-color: rgba(47, 111, 237, 0.5);
+  background: rgba(47, 111, 237, 0.12);
+}
+
+.ag-pill--warn {
+  border-color: rgba(214, 140, 20, 0.55);
+  background: rgba(214, 140, 20, 0.14);
+}
+
+.ag-pill--alert {
+  border-color: rgba(214, 64, 64, 0.55);
+  background: rgba(214, 64, 64, 0.13);
+}
+
+/* ----------------------------------------------------------------- refusal notice */
+.ag-refusal {
+  border: 1px solid rgba(214, 140, 20, 0.45);
+  border-left-width: 4px;
+  border-radius: 10px;
+  background: rgba(214, 140, 20, 0.09);
+  padding: 0.8rem 0.95rem;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.ag-refusal__label {
+  font-weight: 650;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  opacity: 0.75;
+  margin-bottom: 0.3rem;
+}
+
+/* ----------------------------------------------------------------- source blocks */
+.ag-source-meta {
+  font-size: 0.76rem;
+  opacity: 0.68;
+  margin-bottom: 0.45rem;
+}
+
+.ag-source-text {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ----------------------------------------------------------------- sidebar */
+[data-testid="stSidebar"] .ag-side-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-bottom: 0.5rem;
+}
+
+[data-testid="stSidebar"] .ag-side-brand__mark {
+  width: 30px;
+  height: 30px;
+  display: block;
+  border-radius: 8px;
+}
+
+[data-testid="stSidebar"] .ag-side-brand__name {
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.ag-kv {
+  font-size: 0.78rem;
+  opacity: 0.72;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.12rem 0;
+}
+
+.ag-kv code {
+  font-size: 0.72rem;
+}
+
+.ag-foot {
+  font-size: 0.72rem;
+  opacity: 0.55;
+  line-height: 1.5;
+  margin-top: 0.6rem;
+}
+
+/* Metric labels are oversized for a sidebar at default scale. */
+[data-testid="stSidebar"] [data-testid="stMetricValue"] {
+  font-size: 1.35rem;
+}
+
+[data-testid="stSidebar"] [data-testid="stMetricLabel"] p {
+  font-size: 0.76rem;
+  opacity: 0.75;
+}
+
+/* ----------------------------------------------------------------- chat surface */
+[data-testid="stChatMessage"] {
+  border-radius: var(--ag-radius);
+  padding: 0.85rem 1rem;
+  background: var(--ag-surface);
+  border: var(--ag-border);
+  margin-bottom: 0.55rem;
+}
+
+/* Long starter questions must wrap instead of being clipped to one line. `.stButton` is a
+ * long-standing Streamlit class; if it ever disappears the buttons simply fall back to
+ * their default appearance rather than breaking. */
+.stButton button {
+  white-space: normal;
+  height: auto;
+  line-height: 1.35;
+  border-radius: 10px;
+}
+
+@media (max-width: 640px) {
+  .ag-header {
+    gap: 0.7rem;
+    padding: 0.9rem 1rem;
+  }
+  .ag-header__name {
+    font-size: 1.2rem;
+  }
+  .ag-header__tagline {
+    font-size: 0.85rem;
+  }
+}

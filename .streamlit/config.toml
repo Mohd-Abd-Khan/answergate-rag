@@ -1,0 +1,22 @@
+# Streamlit Cloud reads this file from the repository, so the deployed app looks the same
+# as it does locally. Only built-in font stacks are referenced - no external font service,
+# which would be blocked and would slow first paint.
+
+[theme]
+base = "light"
+primaryColor = "#2F6FED"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6FB"
+textColor = "#1B2333"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+
+[client]
+# A stack trace in the browser leaks file paths and internals to whoever is using the
+# assistant. Errors are caught and shown as plain messages instead.
+showErrorDetails = false

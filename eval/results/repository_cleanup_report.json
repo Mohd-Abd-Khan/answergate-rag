@@ -1,0 +1,342 @@
+{
+  "after": {
+    "file_count": 69,
+    "total_bytes": 42067084
+  },
+  "backup": {
+    "entries": 81,
+    "path": "<redacted-backup-archive>.zip",
+    "sha256": "2bc90a722589bf19478936173288586e6cb41009d922aaddf024de05dcd6a7a6",
+    "verified_readable": true
+  },
+  "before": {
+    "cache_bytes": 274620,
+    "cache_files": 24,
+    "file_count": 81,
+    "total_bytes": 42650514,
+    "tracked": 31,
+    "untracked": 43
+  },
+  "bytes_reclaimed": 858050,
+  "corpus_facts_verified": [
+    {
+      "expected": "d4e8e694dafb7088",
+      "fact": "corpus_version",
+      "match": true,
+      "observed": "d4e8e694dafb7088"
+    },
+    {
+      "expected": 27,
+      "fact": "documents",
+      "match": true,
+      "observed": 27
+    },
+    {
+      "expected": 432,
+      "fact": "chunks",
+      "match": true,
+      "observed": 432
+    },
+    {
+      "expected": 384,
+      "fact": "embedding_dimension",
+      "match": true,
+      "observed": 384
+    },
+    {
+      "expected": "BAAI/bge-small-en-v1.5",
+      "fact": "embedding_model",
+      "match": true,
+      "observed": "BAAI/bge-small-en-v1.5"
+    },
+    {
+      "expected": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "fact": "reranker_model",
+      "match": true,
+      "observed": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+    },
+    {
+      "expected": 37,
+      "fact": "pytest_tests",
+      "match": true,
+      "observed": 37
+    },
+    {
+      "expected": 540,
+      "fact": "dev_positive_queries",
+      "match": true,
+      "observed": 540
+    },
+    {
+      "expected": 810,
+      "fact": "test_positive_queries",
+      "match": true,
+      "observed": 810
+    },
+    {
+      "expected": 50,
+      "fact": "dev_negatives",
+      "match": true,
+      "observed": 50
+    },
+    {
+      "expected": 100,
+      "fact": "test_negatives",
+      "match": true,
+      "observed": 100
+    },
+    {
+      "expected": 26872,
+      "fact": "split_rows",
+      "match": true,
+      "observed": 26872
+    }
+  ],
+  "created_at_utc": "2026-08-02T14:15:00.021901+00:00",
+  "explicitly_retained": [
+    {
+      "classification": "required_documentation_and_provenance",
+      "decision": "KEEP",
+      "path": "eval/negatives.txt",
+      "reason": "Looks legacy but is live: it is the migration source for the 15 original out-of-scope questions, and three current files depend on it - eval/generate_negative_ground_truth.py:32 (LEGACY_NEGATIVES), tests/test_negatives.py:51 (asserts every legacy negative was migrated with provenance), and setup.py:20 (REQUIRED file list). Deleting it fails a test."
+    },
+    {
+      "classification": "required_build_source",
+      "decision": "KEEP",
+      "path": "setup.py",
+      "reason": "CLI entry point with no importers, which the safety rules explicitly protect. It is the one-shot bootstrap for a fresh clone and was updated to generate the split before building. Not referenced by README - a documentation gap fixed in this cleanup, not a reason to delete."
+    },
+    {
+      "classification": "required_build_source",
+      "decision": "KEEP",
+      "path": "data/Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv",
+      "reason": "19.2 MB and gitignored, but required to rebuild documents, the store and the split. Its SHA-256 is pinned in eval/split_manifest.json and verified on every build. Explicitly protected by the safety rules."
+    },
+    {
+      "classification": "required_persistent_artifact",
+      "decision": "KEEP",
+      "path": "eval/results/*",
+      "reason": "Ground Truth V1 evidence: per-query records, summaries, error tables and the final report. Explicitly protected by the safety rules."
+    },
+    {
+      "classification": "required_persistent_artifact",
+      "decision": "KEEP",
+      "path": "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50",
+      "reason": "The ACTIVE vector segment of collection 048d7300, proven by the segments table."
+    },
+    {
+      "classification": "test_asset",
+      "decision": "KEEP",
+      "path": "smoke_test.py",
+      "reason": "CLI entry point, no importers. Named in the active architecture list and provides the only end-to-end offline check of the assistant."
+    }
+  ],
+  "files_added": [
+    "eval/DEFERRED_IDEAS.md",
+    "eval/results/repository_cleanup_plan.json",
+    "eval/results/repository_cleanup_pre_state.json"
+  ],
+  "files_removed": [
+    "build_chroma.py",
+    "cache_db/1c779d9b-fd8a-4c87-a0f9-010484493300/data_level0.bin",
+    "cache_db/1c779d9b-fd8a-4c87-a0f9-010484493300/header.bin",
+    "cache_db/1c779d9b-fd8a-4c87-a0f9-010484493300/length.bin",
+    "cache_db/1c779d9b-fd8a-4c87-a0f9-010484493300/link_lists.bin",
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/data_level0.bin",
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/header.bin",
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/length.bin",
+    "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17/link_lists.bin",
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/data_level0.bin",
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/header.bin",
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/length.bin",
+    "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8/link_lists.bin",
+    "eval/results/_build_log.txt",
+    "grounded-rag-v2.ipynb"
+  ],
+  "fixes_applied_during_cleanup": [
+    {
+      "fix": "Quarantined both orphan directories outside the repository, validated the store still returns identical results, then staged the deletion with git rm -r --cached. No -f flag and no destructive git command used.",
+      "problem": "git rm refused to remove chroma_db/8d80d114-... because the two .bin files had local modifications from an earlier Chroma open",
+      "root_cause": "Chroma touched the old segment when the pre-reset collection was opened; the files were dirty relative to the index"
+    }
+  ],
+  "git_commit": "9a3554c6c3866b8f942994cf5655d8349f0afda7",
+  "hygiene_fixes": [
+    ".gitignore: added .pytest_cache/ (was untracked but not ignored)",
+    "README.md: documented setup.py and smoke_test.py, which had no README entry",
+    "README.md: linked eval/DEFERRED_IDEAS.md so it is not an orphan document"
+  ],
+  "information_preserved": {
+    "file": "eval/DEFERRED_IDEAS.md",
+    "reason": "Three designs existed only in the deleted notebook and nowhere in the codebase: a paired bootstrap significance test, the INJECT_OUTDATED staleness fixture, and the title-indexing leakage ablation. They were written up before the notebook was removed."
+  },
+  "removals": [
+    {
+      "classification": "obsolete_unexecuted_experiment_notebook",
+      "deletion_risk": "low",
+      "note": "removed",
+      "path": "grounded-rag-v2.ipynb",
+      "regenerable": false,
+      "removed": true,
+      "size_bytes_before": 77777,
+      "superseded_by": "eval/evaluate_retrieval.py, eval/evaluate_answerability.py, eval/export_ground_truth.py, calibrate.py"
+    },
+    {
+      "classification": "obsolete_superseded_builder",
+      "deletion_risk": "low",
+      "note": "removed",
+      "path": "build_chroma.py",
+      "regenerable": false,
+      "removed": true,
+      "size_bytes_before": 10552,
+      "superseded_by": "05_create_chroma_store.py + 01_documents.py (split-aware)"
+    },
+    {
+      "classification": "orphan_hnsw_segment_directory",
+      "deletion_risk": "medium",
+      "note": "removed",
+      "path": "chroma_db/5b2afacb-8349-4028-b7fd-5244f48b2a17",
+      "regenerable": true,
+      "removed": true,
+      "size_bytes_before": 168100,
+      "superseded_by": "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50 (active vector segment)"
+    },
+    {
+      "classification": "orphan_hnsw_segment_directory",
+      "deletion_risk": "medium",
+      "note": "removed",
+      "path": "chroma_db/8d80d114-661c-430c-8657-c57ba68cabc8",
+      "regenerable": true,
+      "removed": true,
+      "size_bytes_before": 168100,
+      "superseded_by": "chroma_db/33998058-193e-4642-97f8-0dc043d6cb50 (active vector segment)"
+    },
+    {
+      "classification": "regenerable_local_cache",
+      "deletion_risk": "low",
+      "note": "regenerated automatically after removal",
+      "path": "cache_db",
+      "regenerable": true,
+      "removed": false,
+      "size_bytes_before": 381092,
+      "superseded_by": ""
+    },
+    {
+      "classification": "temporary_log",
+      "deletion_risk": "low",
+      "note": "removed",
+      "path": "eval/results/_build_log.txt",
+      "regenerable": true,
+      "removed": true,
+      "size_bytes_before": 2971,
+      "superseded_by": "eval/results/corpus_build_result.json"
+    },
+    {
+      "classification": "regenerable_local_cache",
+      "deletion_risk": "low",
+      "note": "regenerated automatically after removal",
+      "path": "__pycache__",
+      "regenerable": true,
+      "removed": false,
+      "size_bytes_before": 90259,
+      "superseded_by": ""
+    },
+    {
+      "classification": "regenerable_local_cache",
+      "deletion_risk": "low",
+      "note": "regenerated automatically after removal",
+      "path": "eval/__pycache__",
+      "regenerable": true,
+      "removed": false,
+      "size_bytes_before": 43841,
+      "superseded_by": ""
+    },
+    {
+      "classification": "regenerable_local_cache",
+      "deletion_risk": "low",
+      "note": "regenerated automatically after removal",
+      "path": "tests/__pycache__",
+      "regenerable": true,
+      "removed": false,
+      "size_bytes_before": 137299,
+      "superseded_by": ""
+    },
+    {
+      "classification": "regenerable_local_cache",
+      "deletion_risk": "low",
+      "note": "regenerated automatically after removal",
+      "path": ".pytest_cache",
+      "regenerable": true,
+      "removed": false,
+      "size_bytes_before": 3221,
+      "superseded_by": ""
+    }
+  ],
+  "schema_version": "1.0",
+  "status": "COMPLETED",
+  "validations": [
+    {
+      "check": "pytest suite",
+      "command": "python -m pytest -q tests",
+      "expected": "37 passed",
+      "observed": "37 passed",
+      "status": "PASS"
+    },
+    {
+      "check": "offline smoke test",
+      "command": "python smoke_test.py --offline",
+      "expected": "all checks pass",
+      "observed": "ALL OFFLINE CHECKS PASSED (9/9)",
+      "status": "PASS"
+    },
+    {
+      "check": "Chroma reopen after orphan-segment removal",
+      "command": "04_vector_representation.Index()",
+      "expected": "432 chunks / d4e8e694dafb7088",
+      "observed": "432 chunks / d4e8e694dafb7088",
+      "status": "PASS"
+    },
+    {
+      "check": "real retrieval identical to pre-deletion baseline",
+      "command": "hybrid_search on 5 queries, k=3",
+      "expected": "identical document ids, scores and chunk ids",
+      "observed": "5/5 queries bit-identical",
+      "status": "PASS"
+    },
+    {
+      "check": "orchestrator end to end",
+      "command": "python eval/run_ground_truth_pipeline.py --all",
+      "expected": "exit 0, report regenerated",
+      "observed": "exit 0; 3 steps ran, 5 reused; report written",
+      "status": "PASS"
+    },
+    {
+      "check": "Streamlit entry point imports",
+      "command": "import streamlit_app",
+      "expected": "assistant loads",
+      "observed": "432 chunks / d4e8e694dafb7088",
+      "status": "PASS"
+    },
+    {
+      "check": "cache_db regenerates after deletion",
+      "command": "Assistant() via smoke test",
+      "expected": "directory and collection recreated",
+      "observed": "cache_db/chroma.sqlite3 recreated",
+      "status": "PASS"
+    },
+    {
+      "check": "no dangling references to removed files",
+      "command": "git grep for removed filenames",
+      "expected": "no functional references",
+      "observed": "build_chroma 0, corpus_version.txt 0, _build_log 0; grounded-rag-v2 appears once in eval/DEFERRED_IDEAS.md as intentional provenance",
+      "status": "PASS"
+    },
+    {
+      "check": ".env preserved",
+      "command": "line count + key presence",
+      "expected": "19 lines, GROQ_API_KEY intact, ABSTAIN_FLOOR=0.6260",
+      "observed": "19 lines, GROQ_API_KEY intact, ABSTAIN_FLOOR=0.6260",
+      "status": "PASS"
+    }
+  ]
+}

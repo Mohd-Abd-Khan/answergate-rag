@@ -1,0 +1,17 @@
+# CPU-only torch. Without this line pip pulls the CUDA build (~2.5 GB) and the
+# Streamlit Cloud build times out.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch>=2.2
+sentence-transformers>=3.0
+chromadb>=0.5
+rank-bm25
+numpy
+pandas
+openai>=1.40
+python-dotenv
+streamlit>=1.36
+
+# Streamlit Cloud's system sqlite3 is older than the 3.35 chromadb needs; _bootstrap.py
+# swaps this in before chromadb is imported.
+pysqlite3-binary; sys_platform == "linux"
