@@ -67,6 +67,25 @@ Example questions:
 
 ---
 
+## Application Screenshots
+
+### Application Interface
+Overview of AnswerGate RAG and its knowledge base.
+
+![Application Interface](assets/screenshots/homepage.png)
+
+### Grounded Answer Generation
+Generated response with retrieval diagnostics and source transparency.
+
+![Grounded Answer Generation](assets/screenshots/answer-generation.png)
+
+### Intelligent Abstention
+Refuses unsupported questions when documentation does not provide sufficient evidence.
+
+![Intelligent Abstention](assets/screenshots/refusal-gate.png)
+
+---
+
 ## System Architecture
 
 ```mermaid
